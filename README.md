@@ -6,6 +6,17 @@
 
 White blood cell classification using multi-focus microscopy images with selective prediction
 
+## Team Information
+
+**Team Callsign:** leuko
+
+**Project Title:** Selective White Blood Cell Classification Using Multi-Focus Microscopy Images
+
+**Team Members:**
+1. Rejuyan Hossain Shawon
+2. Syed Rahman
+3. Mohammed Zaid
+
 ## Project Organization
 
 ```
