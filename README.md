@@ -14,8 +14,8 @@ White blood cell classification using multi-focus microscopy images with selecti
 
 **Team Members:**
 1. Rejuyan Hossain Shawon
-2. Syed Rahman
-3. Mohammed Zaid
+2. Syed 
+3. Mohammed 
 
 ## Project Organization
 
