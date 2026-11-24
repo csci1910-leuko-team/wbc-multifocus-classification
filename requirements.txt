@@ -1,15 +1,20 @@
 ipython
 jupyterlab
 loguru
+joblib
 matplotlib
 notebook
 numpy
+Pillow
 pandas
 pip
 pytest
 python-dotenv
 ruff
 scikit-learn
+shap
+torch
+threadpoolctl
 tqdm
 typer
 -e .
