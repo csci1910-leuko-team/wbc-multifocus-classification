@@ -18,8 +18,22 @@ White blood cell classification using multi-focus microscopy images with selecti
 3. Mohammed Zaid (commit)
 
 **Requirements**
-Download the Park dataset ZIP avaiable data folder titled "multi-focus-wbc-dataset.zip" and download "data_split.csv" in references folder. Upload both files to Google Drive and give access to drive, run the notebooks in Colab, and save the outputs. For the 10 plane comparison, run Larger CNN v1 first so v2 can load its saved reference results. The order of our notebooks is Gradient boosting -> Small CNN v1 -> Small CNN v2 -> Large CNN v1 -> Large CNN V2
-Our requirements.txt also lists the Python dependencies used by the gradient boosting and CNN notebooks
+Reproducing Results
+
+Download multi-focus-wbc-dataset.zip using the link provided in data/README.md.
+Download data/data_split.csv.
+Upload both files to Google Drive.
+Open the notebooks in Google Colab and connect to Google Drive.
+Run all cells using Runtime → Run all and save the results.
+Run the notebooks in the following order:
+
+Gradient Boosting
+Small CNN v1
+Small CNN v2
+Larger CNN v1
+Larger CNN v2
+Run Larger CNN v1 before Larger CNN v2 so that v2 can load the saved reference results for the single-focus versus multi-focus comparison.
+Python dependencies are listed in requirements.txt.
 
 
 ## Project Organization
