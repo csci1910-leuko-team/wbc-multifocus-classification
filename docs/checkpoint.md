@@ -1,6 +1,7 @@
 # Project Checkpoint — Multi-Focus WBC Classification
 
-November 24, 2026
+
+Note: We have additional notebooks which have errors and need to be worked on so the models are for the workbooks that work currently
 
 ## Pipeline
 
