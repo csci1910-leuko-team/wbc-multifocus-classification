@@ -12,11 +12,9 @@
 ## Download and setup
 
 1. Download the ZIP from the [original Figshare dataset](https://doi.org/10.6084/m9.figshare.26781052.v1) or the [team Google Drive copy](https://drive.google.com/file/d/1-mlH2OeYtZrbq4RzWUgzDmsyQvRndAbV/view?usp=sharing).
-2. Extract the archive locally under `data/raw/`, or upload the ZIP to Google Drive when using Colab.
-3. Locate the main dataset directory containing `labels.csv`, `slide_number.csv`, and JPEG images such as `0_0.jpg` through `0_9.jpg`. Set the dataset path in the experiment notebook to this location (or its ZIP path, depending on the notebook).
-4. Use the committed `data/data_split.csv` for the fixed split. Follow the root README and notebook setup cells for installation and execution.
-
-The raw images and ZIP archives are stored outside Git. Do not commit them to the repository.
+2. Upload the ZIP directly to Google Drive when using Colab 
+3. Download and Upload `data/data_split.csv` into Google drive for the fixed split.
+4. Run
 
 ## Fixed train/validation/test split
 
