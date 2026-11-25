@@ -5,7 +5,7 @@ Note: We have additional notebooks which have errors and need to be worked on so
 
 ## Pipeline
 
-Download and extract the Park multi-focus WBC dataset following `data/README.md`. Load the fixed `data/data_split.csv` containing 18,041 training, 4,075 validation and 3,657 test cells across 214 microscope slides. Keep all focal images of each cell and all cells from each slide in the same partition. The gradient boosting notebook extracts 32 handcrafted color and texture features from one focal image, trains the classifier and saves validation metrics. The CNN notebooks load the same split, preprocess images, train the models and evaluate classification, interpretability and confidence-based deferral. For CNNs, validation is divided by slide into 2,178 development and 1,897 audit cells. The final test set and independent Czech dataset remain reserved for final evaluation. See the root README for execution instructions.
+Our pipeline starts with the Park multi-focus WBC dataset, using a fixed slide-disjoint train/validation/test split. We first trained a gradient boosting model using 32 handcrafted features and performed SHAP analysis to understand its limitations. We then trained Small CNN v1 to learn spatial features and Small CNN v2 to investigate whether increasing image resolution improves classification. After observing limited improvement, we moved to a deeper residual CNN (Larger CNN v1). Finally, Larger CNN v2 uses all 10 focal images as 30 input channels to investigate the benefits of multi-focus imaging. Throughout these experiments, we use interpretability methods and error analysis to guide our experimental decisions.
 
 ## Numbers
 
@@ -24,9 +24,9 @@ Gradient boosting uses full validation; CNNs use the internal validation audit s
 ## Next
 
 - **First deep model and ablation (Mohammed Zaid):** Small CNN v1 and the 96×96 versus 128×128 resolution ablation are complete. The larger residual CNN and its one-plane versus ten-plane comparison are also complete. Higher resolution did not consistently help, whereas multi-focus input improved audit performance.
-- **Remaining models:** DINOv2 and a 3D CNN; team ownership to be confirmed.
-- **Responsible-AI evaluation (proposed owner: Mohammed Zaid):** Fit temperature scaling and select confidence thresholds on development data targeting 80% coverage. Measure actual coverage, accepted error and the fraction of true blasts incorrectly accepted as non-blasts on held-out test data. Evaluate compatible single-image models on the independent Czech dataset using a predefined shared-label mapping and unchanged thresholds.
+- **Remaining models:** DINOv2 and Fine tuned Pretrained models; 
+- **Responsible-AI evaluation (Mohammed Zaid):** We will evaluate whether our models are overconfident when making incorrect predictions and whether confidence-based rejection can effectively identify cells that should be referred for human review. We will compare accepted error at similar coverage levels, check how frequently blasts are incorrectly classified and accepted without human review, and evaluate confidence calibration using temperature scaling. We will also test compatible models on an independent dataset to determine how well they generalize to unfamiliar data
 
 ## Risk
 
-The main risk is data leakage between partitions, which could inflate performance. We verified that microscope slides do not overlap across the fixed splits. Before final evaluation, check cell and slide identifiers, verify patient-level separation where identifiers are available, and ensure that neither the test nor external data influences model selection or calibration.
+A major risk is that our models may perform well on images from the original dataset but struggle with images collected using different microscopes, staining procedures, or laboratory conditions. Another concern is the limited number of samples for certain cell types, which may result in poor minority-class performance despite high overall accuracy. We will address these risks through external dataset evaluation, per-class error analysis, and confidence-based human deferral.
