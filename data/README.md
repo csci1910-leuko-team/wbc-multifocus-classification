@@ -14,7 +14,7 @@
 1. Download the ZIP from the [original Figshare dataset](https://doi.org/10.6084/m9.figshare.26781052.v1) or the [team Google Drive copy](https://drive.google.com/file/d/1-mlH2OeYtZrbq4RzWUgzDmsyQvRndAbV/view?usp=sharing).
 2. Upload the ZIP directly to Google Drive when using Colab 
 3. Download and Upload `data/data_split.csv` into Google drive for the fixed split.
-4. Run
+4. Download and run the colab notebooks and run in order from Gradientboosting -> Small Cnn v1 -> Small Cnn v2 -> Large Cnn v1 -> Large Cnn v2
 
 ## Fixed train/validation/test split
 
@@ -31,7 +31,7 @@ All ten focal images of a cell remain in the same partition. The split is groupe
 
 The original archive also includes a separate `validation/` directory with six broader categories. This is not our fixed validation partition and is excluded from the main 18-class experiments.
 
-## Held-out distribution-shift setting
+## External dataset
 
 - Source: Bodzas, Kodytek and Zidek (2023), *A high-resolution large-scale dataset of pathological and normal white blood cells*.
 - Dataset: https://doi.org/10.6084/m9.figshare.22680517.v1
