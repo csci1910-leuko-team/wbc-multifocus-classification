@@ -1,5 +1,17 @@
 # Data
-/data/
+/data/raw/*
+/data/external/*
+/data/interim/*
+/data/processed/*
+!/data/*/.gitkeep
+/runs/
+/models/*
+!/models/.gitkeep
+!/models/README.md
+*.pt
+*.pth
+*.joblib
+*.npz
 
 # Mac OS-specific storage files
 .DS_Store

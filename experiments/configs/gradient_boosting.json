@@ -1,0 +1,15 @@
+{
+  "model": "gradient_boosting",
+  "notebook": "01-mz-gradient-boosting.ipynb",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "size": 64,
+  "planes": 1,
+  "max_iter": 100,
+  "max_leaf_nodes": 15,
+  "learning_rate": 0.1,
+  "shap_sample": 128
+}

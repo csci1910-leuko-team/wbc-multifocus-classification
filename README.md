@@ -25,21 +25,19 @@ Download data/data_split.csv.
 Upload both files to Google Drive.
 Open the notebooks in Google Colab and connect to Google Drive.
 Run all cells using Runtime → Run all and save the results.
-Run the notebooks in the following order:
+Run the completed notebooks in order:
 
-Gradient Boosting
-Small CNN v1
-Small CNN v2
-Larger CNN v1
-Larger CNN v2
-Run Larger CNN v1 before Larger CNN v2 so that v2 can load the saved reference results for the single-focus versus multi-focus comparison.
-Python dependencies are listed in requirements.txt.
+1. [01-mz-gradient-boosting](notebooks/01-mz-gradient-boosting.ipynb)
+2. [02-mz-small-cnn-v1](notebooks/02-mz-small-cnn-v1.ipynb)
+3. [03-mz-small-cnn-v2](notebooks/03-mz-small-cnn-v2.ipynb)
+4. [04-mz-larger-cnn-single-focus](notebooks/04-mz-larger-cnn-single-focus.ipynb)
+5. [05-mz-larger-cnn-multi-focus](notebooks/05-mz-larger-cnn-multi-focus.ipynb)
 
+Each v2 comparison uses its matching v1 run directory. Package commands and environment notes are in [reproducibility](docs/reproducibility.md). See [methodology](docs/methodology.md), [recorded metrics](experiments/results.csv), [figures](reports/figures/index.csv) and [responsible AI](docs/responsible-ai.md).
 
 ## Project Organization
 
 ```
-├── LICENSE            <- Open-source license if one is chosen
 ├── Makefile           <- Makefile with convenience commands like `make data` or `make train`
 ├── README.md          <- The top-level README for developers using this project.
 ├── data
@@ -48,7 +46,8 @@ Python dependencies are listed in requirements.txt.
 │   ├── processed      <- The final, canonical data sets for modeling.
 │   └── raw            <- The original, immutable data dump.
 │
-├── docs               <- A default mkdocs project; see www.mkdocs.org for details
+├── docs               <- Methodology, reproduction instructions and historical checkpoint
+├── experiments        <- Run configurations, experiment log and recorded metrics
 │
 ├── models             <- Trained and serialized models, model predictions, or model summaries
 │
@@ -67,21 +66,21 @@ Python dependencies are listed in requirements.txt.
 ├── requirements.txt   <- The requirements file for reproducing the analysis environment, e.g.
 │                         generated with `pip freeze > requirements.txt`
 │
-├── setup.cfg          <- Configuration file for flake8
+├── tests              <- Lightweight split, data, model and evaluation checks
 │
 └── leuko   <- Source code for use in this project.
     │
     ├── __init__.py             <- Makes leuko a Python module
     │
-    ├── config.py               <- Store useful variables and configuration
+    ├── config.py               <- Load experiment configurations
     │
-    ├── dataset.py              <- Scripts to download or generate data
+    ├── dataset.py              <- Park archive loading and split verification
     │
     ├── features.py             <- Code to create features for modeling
     │
     ├── modeling                
     │   ├── __init__.py 
-    │   ├── predict.py          <- Code to run model inference with trained models          
+    │   ├── predict.py          <- Confidence calibration and selective evaluation
     │   └── train.py            <- Code to train models
     │
     └── plots.py                <- Code to create visualizations

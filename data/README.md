@@ -14,7 +14,7 @@
 1. Download the ZIP from the [original Figshare dataset](https://doi.org/10.6084/m9.figshare.26781052.v1) or the [team Google Drive copy](https://drive.google.com/file/d/1-mlH2OeYtZrbq4RzWUgzDmsyQvRndAbV/view?usp=sharing).
 2. Upload the ZIP directly to Google Drive when using Colab 
 3. Download and Upload `data/data_split.csv` into Google drive for the fixed split.
-4. Download and run the colab notebooks and run in order from Gradientboosting -> Small Cnn v1 -> Small Cnn v2 -> Large Cnn v1 -> Large Cnn v2
+4. Run the Colab notebooks in the order listed in the [root README](../README.md). See the [package reproduction commands](../docs/reproducibility.md) for local paths and v1 reference folders.
 
 ## Fixed train/validation/test split
 
@@ -27,7 +27,7 @@ The committed `data_split.csv` contains one row per cell with columns `img_num`,
 | Test | 3,657 | 31 | 14.19% |
 | Total | 25,773 | 214 | 100% |
 
-All ten focal images of a cell remain in the same partition. The split is grouped by microscope slide; no slide occurs in more than one partition. Patient-level disjointness has not been established. Use training data for fitting, validation data for development and confidence calibration, and reserve the test partition for final evaluation. Do not regenerate the split between experiments. Any internal development subdivisions must remain within the development data and be documented in the notebooks.
+All ten focal images of a cell remain in the same partition. The split is grouped by microscope slide; no slide occurs in more than one partition. Patient-level disjointness has not been established. Use training data for fitting, validation data for development and confidence calibration, and reserve the test partition for final evaluation. Do not regenerate the split between experiments.
 
 The original archive also includes a separate `validation/` directory with six broader categories. This is not our fixed validation partition and is excluded from the main 18-class experiments.
 
@@ -40,3 +40,9 @@ The original archive also includes a separate `validation/` directory with six b
 - Download separately from Figshare and extract locally into `data/external/`.
 
 This independent dataset from the Czech Republic provides a different imaging source and is reserved for external evaluation, not training, model selection, or confidence calibration. Evaluate compatible single-image models using a predefined shared-label mapping (including merging myeloblast and lymphoblast labels into blast where appropriate). Report coverage, accepted error, and missed-blast fraction using thresholds fixed on the primary validation data. The external evaluation and final label mapping are pending at the checkpoint; the ten-plane model cannot be directly evaluated using single-plane images without changing its input protocol.
+
+## Frozen CNN validation roles
+
+[validation_split.csv](validation_split.csv) contains the img_num, slide_num and role of each of the 4,075 validation cells in data_split.csv. Replaying the split code from each of the four executed CNN notebooks on the canonical cell table yielded identical ordered records. The original code grouped validation cells by integer slide number using GroupShuffleSplit (one split, test_size=0.5, random_state=2026). All four saved notebook outputs report the same counts and parent-split SHA-256 (d4bc6d64895d8678905e6d5d8b906cdd4faa5ce8ec1f82c6e0fa16cac57ca131). The original Drive role exports remain outstanding for a separate artifact comparison.
+
+Development contains 2,178 cells on 20 slides for checkpoint selection, calibration and threshold selection. Audit contains 1,897 cells on 20 other slides for internal evaluation. Cells and slides occur in only one role. Gradient boosting reports the full 4,075-cell validation population.

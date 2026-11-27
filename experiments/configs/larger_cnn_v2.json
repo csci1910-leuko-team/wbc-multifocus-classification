@@ -1,0 +1,21 @@
+{
+  "model": "larger_cnn_v2",
+  "notebook": "05-mz-larger-cnn-multi-focus.ipynb",
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "size": 96,
+  "planes": 10,
+  "epochs": 12,
+  "batch_size": 64,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "cross_entropy",
+  "color_jitter": false,
+  "review_fraction": 0.2,
+  "validation_group_seed": 2026,
+  "development_fraction": 0.5
+}

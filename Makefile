@@ -61,13 +61,16 @@ create_environment:
 #################################################################################
 
 
-## Make dataset
-.PHONY: data
-data: requirements
-	$(PYTHON_INTERPRETER) leuko/dataset.py
+## Verify the canonical split and experiment configuration
+.PHONY: data train
+MODEL ?= gradient_boosting
+data:
+	$(PYTHON_INTERPRETER) -m leuko.pipeline --model $(MODEL) --check
 
+## Run one experiment (provide ARGS for a reference or non-default paths)
+train:
+	$(PYTHON_INTERPRETER) -m leuko.pipeline --model $(MODEL) $(ARGS)
 
-#################################################################################
 # Self Documenting Commands                                                     #
 #################################################################################
 
