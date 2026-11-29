@@ -1,5 +1,5 @@
 # Experiment log
-NOTE: Currently we have notebooks which have errors and can not run that we are working on the following is only the notebooks we have completed and can run with clear results
+Five completed experiments by Mohammed Zaid. See [configurations](configs/) and [machine-readable results](results.csv).
 ## Evaluation protocol
 
 All current shared-split experiments use the Park multi-focus WBC dataset and the fixed `data_split.csv`: 18,041 training, 4,075 validation and 3,657 test cells, grouped by microscope slide. Gradient boosting uses the full validation set; CNNs subdivide validation into 2,178 development and 1,897 audit cells by slide. Development is used for epoch selection, calibration and threshold selection. Audit metrics are internal validation results, not final test results. The Czech external dataset is reserved for distribution-shift evaluation.
@@ -38,3 +38,4 @@ CNN settings (all four configurations): AdamW, learning rate 0.001, weight decay
 
 The GB and CNN evaluation subsets differ, so these numbers are not a strictly matched comparison. CNN confidence thresholds are selected on development data, not external dataset.
 
+Source cell and output indexes are zero-based. Mean rows summarize three seeds with sample SD. Individual CNN audit metrics missing from printed outputs are marked unavailable. The v1/v2 prefixes on matched-coverage metrics identify the reference and new model in the source notebook. Final test and external results are pending.

@@ -15,13 +15,13 @@ classifiers = [
     "Programming Language :: Python :: 3",
     
 ]
-requires-python = "~=3.13.0"
+requires-python = ">=3.12,<3.14"
 
 
 [tool.ruff]
 line-length = 99
 src = ["leuko"]
-include = ["pyproject.toml", "leuko/**/*.py"]
+include = ["pyproject.toml", "leuko/**/*.py", "tests/**/*.py"]
 
 [tool.ruff.lint]
 extend-select = ["I"]  # Add import sorting
@@ -30,3 +30,6 @@ extend-select = ["I"]  # Add import sorting
 known-first-party = ["leuko"]
 force-sort-within-sections = true
 
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

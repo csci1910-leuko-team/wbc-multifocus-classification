@@ -1,29 +1,21 @@
-from pathlib import Path
+import io
 
-from loguru import logger
-from tqdm import tqdm
-import typer
+import numpy as np
+from PIL import Image
 
-from leuko.config import PROCESSED_DATA_DIR
-
-app = typer.Typer()
-
-
-@app.command()
-def main(
-    # ---- REPLACE DEFAULT PATHS AS APPROPRIATE ----
-    input_path: Path = PROCESSED_DATA_DIR / "dataset.csv",
-    output_path: Path = PROCESSED_DATA_DIR / "features.csv",
-    # -----------------------------------------
-):
-    # ---- REPLACE THIS WITH YOUR OWN CODE ----
-    logger.info("Generating features from dataset...")
-    for i in tqdm(range(10), total=10):
-        if i == 5:
-            logger.info("Something happened for iteration 5.")
-    logger.success("Features generation complete.")
-    # -----------------------------------------
+FEATURES = [
+    f"{channel} {stat}"
+    for channel in "RGB"
+    for stat in ["mean", "std"] + [f"hist bin {i}" for i in range(8)]
+] + ["gray vertical difference", "gray horizontal difference"]
 
 
-if __name__ == "__main__":
-    app()
+def features(image_bytes):
+    with Image.open(io.BytesIO(image_bytes)) as image:
+        rgb = np.asarray(image.convert("RGB").resize((64, 64)), dtype=np.float32) / 255
+    result = []
+    for channel in rgb.transpose(2, 0, 1):
+        result.extend([channel.mean(), channel.std()])
+        result.extend(np.histogram(channel, bins=8, range=(0, 1), density=True)[0])
+    gray = rgb.mean(axis=2)
+    return result + [np.abs(np.diff(gray, axis=axis)).mean() for axis in (0, 1)]
