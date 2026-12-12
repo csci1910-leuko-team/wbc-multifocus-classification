@@ -1,0 +1,75 @@
+{
+  "model": "rhs_dinov2_single_scratch",
+  "notebook": "07-rhs-dinov2-single-scratch.ipynb",
+  "author": "Rejuyan Hossain Shawon",
+  "execution": "notebook_only",
+  "seeds": [
+    42
+  ],
+  "size": 224,
+  "batch_size": 16,
+  "num_workers": 2,
+  "dataset": "Park multi-focus WBC",
+  "split": "data/data_split.csv",
+  "classes": 18,
+  "validation_partition": "full validation",
+  "test_partition": "fixed test",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "planes": 1,
+  "focal_indices": [
+    0
+  ],
+  "backbone": "facebook/dinov2-small",
+  "initialization": "random",
+  "fusion": "none",
+  "input_shape": [
+    3,
+    224,
+    224
+  ],
+  "epochs": 25,
+  "gradient_accumulation": 4,
+  "optimizer": "AdamW",
+  "backbone_learning_rate": 1e-05,
+  "head_learning_rate": 0.0001,
+  "weight_decay": 0.01,
+  "loss": "class_weighted_cross_entropy",
+  "scheduler": {
+    "name": "CosineAnnealingLR",
+    "T_max": 25,
+    "eta_min": 1e-07
+  },
+  "gradient_clip_norm": 1.0,
+  "checkpoint_selection": "validation_macro_f1",
+  "checkpoint": "best_model.pt",
+  "review_fraction": 0.2,
+  "coverage_targets": [
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "augmentation": {
+    "horizontal_flip_probability": 0.5,
+    "vertical_flip_probability": 0.5,
+    "rotation_degrees": [
+      -180,
+      180
+    ]
+  },
+  "run_status": "single_seed_completed"
+}
