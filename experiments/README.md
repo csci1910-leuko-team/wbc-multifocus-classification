@@ -47,21 +47,21 @@ These eight notebook experiments use the same Park slide-disjoint split (18,041 
 
 ### Individual runs (single seed)
 
-Common training settings: 224 × 224 RGB planes, 18 classes, seed 42, 25 epochs, batch size 16, gradient accumulation 4, AdamW, backbone/head learning rates 1e-5/1e-4, weight decay 0.01, class-weighted cross-entropy and cosine annealing. Checkpoints are selected by validation macro-F1. Exact run dates are not available in the inspected saved outputs; the log was updated on 2026-12-12, not necessarily the training date.
+Common training settings: 224 × 224 RGB planes, 18 classes, seed 42, 25 epochs, batch size 16, gradient accumulation 4, AdamW, backbone/head learning rates 1e-5/1e-4, weight decay 0.01, class-weighted cross-entropy and cosine annealing. Checkpoints are selected by validation macro-F1. Run dates (UTC) for Rejuyan’s experiments are estimated as two calendar days before the original GitHub upload dates, using the author-confirmed upload dates. Exact execution timestamps were not recorded; these estimates are not verified training dates.
 
 | Run date (UTC) | Author | Model / notebook | Configuration | Seed | Best epoch / validation macro-F1 | Test accuracy | Test macro-F1 | Notes |
 |---|---|---|---|---:|---|---:|---:|---|
-| Not recorded | Rejuyan Hossain Shawon | [DINOv2 scratch, focus 0](../notebooks/07-rhs-dinov2-single-scratch.ipynb) | [JSON](configs/rhs/rhs_dinov2_single_scratch.json) | 42 | 20 / 0.4043 | 0.6421 | 0.4703 | Random initialization |
-| Not recorded | Rejuyan Hossain Shawon | [DINOv2 scratch, 10 planes](../notebooks/08-rhs-dinov2-multi-scratch.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_scratch.json) | 42 | 21 / 0.4852 | 0.6973 | 0.5277 | 30-channel stacking |
-| Not recorded | Rejuyan Hossain Shawon | [DINOv2 pretrained, focus 0](../notebooks/09-rhs-dinov2-single-pretrained.ipynb) | [JSON](configs/rhs/rhs_dinov2_single_pretrained.json) | 42 | 16 / 0.6913 | 0.8329 | 0.7149 | Full fine-tuning |
-| Not recorded | Rejuyan Hossain Shawon | [DINOv2 pretrained V1, 10 planes](../notebooks/10-rhs-dinov2-multi-pretrained-v1.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v1.json) | 42 | 19 / 0.6127 | 0.7944 | 0.6816 | Original 30-channel approach |
-| Not recorded | Rejuyan Hossain Shawon | [DINOv2 pretrained V2, 10 planes](../notebooks/11-rhs-dinov2-multi-pretrained-v2.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2.json) | 42 | 13 / 0.7462 | 0.8603 | 0.7507 | Shared RGB backbone; attention pooling |
-| Not recorded | Rejuyan Hossain Shawon | [ResNet-34 pretrained, focus 0](../notebooks/12-rhs-resnet34-single-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_single_focus.json) | 42 | 24 / 0.6081 | 0.8042 | 0.6936 | ImageNet-1K V1 |
-| Not recorded | Rejuyan Hossain Shawon | [ResNet-34 pretrained, 10 planes](../notebooks/13-rhs-resnet34-multi-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus.json) | 42 | 16 / 0.6408 | 0.8195 | 0.7233 | Shared RGB backbone; attention pooling |
+| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 scratch, focus 0](../notebooks/07-rhs-dinov2-single-scratch.ipynb) | [JSON](configs/rhs/rhs_dinov2_single_scratch.json) | 42 | 20 / 0.4043 | 0.6421 | 0.4703 | Random initialization |
+| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 scratch, 10 planes](../notebooks/08-rhs-dinov2-multi-scratch.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_scratch.json) | 42 | 21 / 0.4852 | 0.6973 | 0.5277 | 30-channel stacking |
+| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 pretrained, focus 0](../notebooks/09-rhs-dinov2-single-pretrained.ipynb) | [JSON](configs/rhs/rhs_dinov2_single_pretrained.json) | 42 | 16 / 0.6913 | 0.8329 | 0.7149 | Full fine-tuning |
+| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 pretrained V1, 10 planes](../notebooks/10-rhs-dinov2-multi-pretrained-v1.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v1.json) | 42 | 19 / 0.6127 | 0.7944 | 0.6816 | Original 30-channel approach |
+| 2026-11-27 (estimated) | Rejuyan Hossain Shawon | [DINOv2 pretrained V2, 10 planes](../notebooks/11-rhs-dinov2-multi-pretrained-v2.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2.json) | 42 | 13 / 0.7462 | 0.8603 | 0.7507 | Shared RGB backbone; attention pooling |
+| 2026-11-29 (estimated) | Rejuyan Hossain Shawon | [ResNet-34 pretrained, focus 0](../notebooks/12-rhs-resnet34-single-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_single_focus.json) | 42 | 24 / 0.6081 | 0.8042 | 0.6936 | ImageNet-1K V1 |
+| 2026-11-29 (estimated) | Rejuyan Hossain Shawon | [ResNet-34 pretrained, 10 planes](../notebooks/13-rhs-resnet34-multi-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus.json) | 42 | 16 / 0.6408 | 0.8195 | 0.7233 | Shared RGB backbone; attention pooling |
 
 ### Focal-plane ablation
 
-[Notebook 14](../notebooks/14-rhs-dinov2-ablation-study.ipynb) · [Configuration](configs/rhs/rhs_dinov2_ablation_study.json). Author: Rejuyan Hossain Shawon. Run date: not recorded. Uses the frozen seed-42 V2 checkpoint (epoch 13), cached features and validation macro-F1 to select fixed subsets. No retraining.
+[Notebook 14](../notebooks/14-rhs-dinov2-ablation-study.ipynb) · [Configuration](configs/rhs/rhs_dinov2_ablation_study.json). Author: Rejuyan Hossain Shawon. Run date (UTC): 2026-12-05 (estimated). Uses the frozen seed-42 V2 checkpoint (epoch 13), cached features and validation macro-F1 to select fixed subsets. No retraining.
 
 | Fixed subset | Test accuracy (%) | Test macro-F1 (%) |
 |---|---:|---:|
