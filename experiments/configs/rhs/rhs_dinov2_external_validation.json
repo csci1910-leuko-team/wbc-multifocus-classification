@@ -1,7 +1,7 @@
 {
   "model": "rhs_dinov2_external_validation",
   "author": "Rejuyan Hossain Shawon",
-  "notebook": "15-rhs-dinov2-external-validation-6class-8class.ipynb",
+  "notebook": "7.1-rhs-dinov2-external-validation-6class-8class.ipynb",
   "execution": "notebook_only",
   "runtime": "Kaggle",
   "seeds": [

@@ -1,6 +1,6 @@
 {
   "model": "rhs_dinov2_multi_pretrained_v2_seed44",
-  "notebook": "11-rhs-dinov2-multi-pretrained-v2-seed44.ipynb",
+  "notebook": "4.3-rhs-dinov2-multi-pretrained-v2-seed44.ipynb",
   "author": "Rejuyan Hossain Shawon",
   "execution": "notebook_only",
   "seeds": [

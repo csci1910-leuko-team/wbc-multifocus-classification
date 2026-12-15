@@ -30,19 +30,25 @@ Run all cells using Runtime → Run all and save the results.
 
 Use the notebooks for the model or analysis you want to reproduce. The earlier baseline and CNN notebooks use Colab. The executed DINOv2 and ResNet originals include Kaggle inputs or notebook-specific setup cells. Follow the linked notebook's setup and use the saved split.
 
-| Stage | Notebook |
+| No. | Stage |
 |---|---|
-| Non-deep baseline and SHAP | [Gradient boosting](notebooks/01-mz-gradient-boosting.ipynb) |
-| Simple neural baseline | [Larger CNN v1, single focus](notebooks/02-mz-larger-cnn-single-focus.ipynb) |
-| Scratch CNN comparison | [Larger CNN v2, ten focus](notebooks/03-mz-larger-cnn-multi-focus.ipynb) |
-| Pretrained 3D CNN | [R(2+1)D-18](notebooks/06-sr-mz-r2plus1d18-multi-focus.ipynb) |
-| Interpretability | Larger CNN notebooks above include Grad-CAM and occlusion. For R(2+1)D-18, see the [executed linear probes](notebooks/18-mz-r2plus1d18-linear-probes.ipynb) and [optional Grad-CAM and occlusion notebook](notebooks/19-mz-r2plus1d18-validation-interpretability.ipynb). The optional notebook needs all requested best checkpoints. |
-| Pretrained transformers | [DINOv2 single focus](notebooks/09-rhs-dinov2-single-pretrained.ipynb), [ten focus, seed 42](notebooks/11-rhs-dinov2-multi-pretrained-v2.ipynb), [ten focus, seed 43](notebooks/11-rhs-dinov2-multi-pretrained-v2-seed43.ipynb), [ten focus, seed 44](notebooks/11-rhs-dinov2-multi-pretrained-v2-seed44.ipynb), and [three-seed analysis](notebooks/16-rhs-dinov2-multiseed-analysis.ipynb) |
-| Pretrained 2D CNNs | [ResNet-34 single focus](notebooks/12-rhs-resnet34-single-focus.ipynb), [ten focus, seed 42](notebooks/13-rhs-resnet34-multi-focus.ipynb), [ten focus, seeds 43 and 44](notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb), and [three-seed analysis](notebooks/17-rhs-resnet34-multiseed-analysis.ipynb) |
-| Ablation | [DINOv2 focal-plane ablations](notebooks/14-rhs-dinov2-ablation-study.ipynb) |
-| External validation | [Bodzas zero-shot evaluation](notebooks/16-sr-dinov2-bodzas-external.ipynb) and [six- and eight-class sensitivity analysis](notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) |
+| 1 | [Gradient boosting and SHAP](notebooks/1-mz-gradient-boosting.ipynb) |
+| 2 | [Larger CNN v1, single focus](notebooks/2-mz-larger-cnn-single-focus.ipynb) |
+| 2.1 | [Larger CNN v2, ten focus](notebooks/2.1-mz-larger-cnn-multi-focus.ipynb) |
+| 3 | [R(2+1)D-18](notebooks/3-sr-mz-r2plus1d18-multi-focus.ipynb) |
+| 3.1 | [R(2+1)D-18 linear probes](notebooks/3.1-mz-r2plus1d18-linear-probes.ipynb) |
+| 3.2 | [R(2+1)D-18 Grad-CAM and occlusion](notebooks/3.2-mz-r2plus1d18-validation-interpretability.ipynb), optional and requires the requested checkpoints |
+| 4 | [DINOv2 pretrained, single focus](notebooks/4-rhs-dinov2-single-pretrained.ipynb) |
+| 4.1–4.3 | DINOv2 pretrained, ten focus, [seed 42](notebooks/4.1-rhs-dinov2-multi-pretrained-v2-seed42.ipynb), [seed 43](notebooks/4.2-rhs-dinov2-multi-pretrained-v2-seed43.ipynb) and [seed 44](notebooks/4.3-rhs-dinov2-multi-pretrained-v2-seed44.ipynb) |
+| 4.4–4.5 | [DINOv2 three-seed analysis](notebooks/4.4-rhs-dinov2-multiseed-analysis.ipynb) and [training continuation](notebooks/4.5-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb) |
+| 5 | [ResNet-34 pretrained, single focus](notebooks/5-rhs-resnet34-single-focus.ipynb) |
+| 5.1–5.2 | ResNet-34, ten focus, [seed 42](notebooks/5.1-rhs-resnet34-multi-focus-seed42.ipynb) and [seeds 43 and 44](notebooks/5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb) |
+| 5.3 | [ResNet-34 three-seed analysis](notebooks/5.3-rhs-resnet34-multiseed-analysis.ipynb) |
+| 6 | [DINOv2 focal-plane ablations](notebooks/6-rhs-dinov2-ablation-study.ipynb) |
+| 7 | [Bodzas zero-shot evaluation](notebooks/7-sr-dinov2-bodzas-external.ipynb) |
+| 7.1 | [DINOv2 six- and eight-class external validation](notebooks/7.1-rhs-dinov2-external-validation-6class-8class.ipynb) |
 
-The [DINOv2 continuation notebook](notebooks/11-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb) is an entry point for reproducing seeds 43 and 44. The executed notebooks in the table supply the saved results currently in Git. Files beginning with (OLD) are historical experiments kept for provenance.
+The [DINOv2 continuation notebook](notebooks/4.5-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb) is an entry point for reproducing seeds 43 and 44. The executed notebooks in the table supply the saved results currently in Git. Files beginning with (OLD) are historical experiments kept for provenance.
 
 The final Larger CNN notebooks evaluate 3,657 Park test cells. Run the single-focus notebook first for the paired comparison. The earlier internal-audit runs are archived under (OLD). Each v2 comparison uses its matching v1 run directory. Package commands and environment notes are in [reproducibility](docs/reproducibility.md). See [methodology](docs/methodology.md), [recorded metrics](experiments/results.csv), [figures](reports/figures/index.csv), [responsible AI](docs/responsible-ai.md), the [interpretability plan](docs/interpretability_plan.md) and the [AI usage log](docs/ai-usage.md).
 
@@ -107,18 +113,18 @@ The following experiments extend the original baseline work with pretrained and 
 
 - [(OLD) 07-rhs-dinov2-single-scratch](<notebooks/(OLD) 07-rhs-dinov2-single-scratch.ipynb>)
 - [(OLD) 08-rhs-dinov2-multi-scratch](<notebooks/(OLD) 08-rhs-dinov2-multi-scratch.ipynb>)
-- [09-rhs-dinov2-single-pretrained](notebooks/09-rhs-dinov2-single-pretrained.ipynb)
+- [4-rhs-dinov2-single-pretrained](notebooks/4-rhs-dinov2-single-pretrained.ipynb)
 - [(OLD) 10-rhs-dinov2-multi-pretrained-v1](<notebooks/(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb>)
-- [11-rhs-dinov2-multi-pretrained-v2-seed43](notebooks/11-rhs-dinov2-multi-pretrained-v2-seed43.ipynb)
-- [11-rhs-dinov2-multi-pretrained-v2-seed44](notebooks/11-rhs-dinov2-multi-pretrained-v2-seed44.ipynb)
-- [11-rhs-dinov2-multi-pretrained-v2](notebooks/11-rhs-dinov2-multi-pretrained-v2.ipynb)
-- [12-rhs-resnet34-single-focus](notebooks/12-rhs-resnet34-single-focus.ipynb)
-- [13-rhs-resnet34-multi-focus-seeds43-44](notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb)
-- [13-rhs-resnet34-multi-focus](notebooks/13-rhs-resnet34-multi-focus.ipynb)
-- [14-rhs-dinov2-ablation-study](notebooks/14-rhs-dinov2-ablation-study.ipynb)
-- [15-rhs-dinov2-external-validation-6class-8class](notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb)
-- [16-rhs-dinov2-multiseed-analysis](notebooks/16-rhs-dinov2-multiseed-analysis.ipynb)
-- [17-rhs-resnet34-multiseed-analysis](notebooks/17-rhs-resnet34-multiseed-analysis.ipynb)
+- [4.2-rhs-dinov2-multi-pretrained-v2-seed43](notebooks/4.2-rhs-dinov2-multi-pretrained-v2-seed43.ipynb)
+- [4.3-rhs-dinov2-multi-pretrained-v2-seed44](notebooks/4.3-rhs-dinov2-multi-pretrained-v2-seed44.ipynb)
+- [4.1-rhs-dinov2-multi-pretrained-v2-seed42](notebooks/4.1-rhs-dinov2-multi-pretrained-v2-seed42.ipynb)
+- [5-rhs-resnet34-single-focus](notebooks/5-rhs-resnet34-single-focus.ipynb)
+- [5.2-rhs-resnet34-multi-focus-seeds43-44](notebooks/5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb)
+- [5.1-rhs-resnet34-multi-focus-seed42](notebooks/5.1-rhs-resnet34-multi-focus-seed42.ipynb)
+- [6-rhs-dinov2-ablation-study](notebooks/6-rhs-dinov2-ablation-study.ipynb)
+- [7.1-rhs-dinov2-external-validation-6class-8class](notebooks/7.1-rhs-dinov2-external-validation-6class-8class.ipynb)
+- [4.4-rhs-dinov2-multiseed-analysis](notebooks/4.4-rhs-dinov2-multiseed-analysis.ipynb)
+- [5.3-rhs-resnet34-multiseed-analysis](notebooks/5.3-rhs-resnet34-multiseed-analysis.ipynb)
 
 ### Held-out Park test results
 
@@ -169,8 +175,8 @@ The additional experiments currently use notebook implementations, not the reusa
 The following additional notebooks are retained for the team report; their final status and attribution should be confirmed by the respective authors.
 
 - [(OLD) 06-sr-3d-cnn](<notebooks/(OLD) 06-sr-3d-cnn.ipynb>)
-- [06-sr-mz-r2plus1d18-multi-focus](notebooks/06-sr-mz-r2plus1d18-multi-focus.ipynb)
+- [3-sr-mz-r2plus1d18-multi-focus](notebooks/3-sr-mz-r2plus1d18-multi-focus.ipynb)
 - [(OLD) DinoBloom_S_10_Focus_Colab](<notebooks/(OLD) DinoBloom_S_10_Focus_Colab.ipynb>)
-- [16-sr-dinov2-bodzas-external](notebooks/16-sr-dinov2-bodzas-external.ipynb)
+- [7-sr-dinov2-bodzas-external](notebooks/7-sr-dinov2-bodzas-external.ipynb)
 - [(OLD) ResNet50_10_Focus_Colab](<notebooks/(OLD) ResNet50_10_Focus_Colab.ipynb>)
-- [11-rhs-dinov2-multi-pretrained-v2-seeds43-44](notebooks/11-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb)
+- [4.5-rhs-dinov2-multi-pretrained-v2-seeds43-44](notebooks/4.5-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb)

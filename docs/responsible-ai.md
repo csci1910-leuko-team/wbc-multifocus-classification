@@ -25,4 +25,4 @@ These results show that high confidence does not guarantee correct classificatio
 
 Deferred cells require expert review, and accepted predictions also require appropriate oversight. Blast-specific errors and class support should be reported separately rather than inferred from overall accuracy. The external results come from one checkpoint, so external seed variability and clinical safety remain unestablished. These experiments are research evaluations, not validation for autonomous diagnosis.
 
-Evidence: [external evaluation notebook](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb), [experiment log](../experiments/README.md), and [results](../experiments/results.csv).
+Evidence: [external evaluation notebook](../notebooks/7.1-rhs-dinov2-external-validation-6class-8class.ipynb), [experiment log](../experiments/README.md), and [results](../experiments/results.csv).

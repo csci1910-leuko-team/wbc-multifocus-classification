@@ -45,7 +45,7 @@ This independent dataset from the Czech Republic provides a different imaging so
 
 The external evaluation described as pending above was subsequently completed for the pretrained single-focus DINOv2 checkpoint (seed 42, epoch 16). The run date is 2026-12-14 (UTC), as confirmed by the author. The original Park split and training labels were not changed.
 
-The [external evaluation notebook](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) retrieves the Bodzas files through Figshare collection 6612970, extracts the single-cell images and checks the extracted category counts against the expected counts. The following mapping is used:
+The [external evaluation notebook](../notebooks/7.1-rhs-dinov2-external-validation-6class-8class.ipynb) retrieves the Bodzas files through Figshare collection 6612970, extracts the single-cell images and checks the extracted category counts against the expected counts. The following mapping is used:
 
 | Bodzas source category | Park model label | Images | Mapping |
 | --- | --- | ---: | --- |
