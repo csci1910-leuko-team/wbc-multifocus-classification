@@ -1,0 +1,4 @@
+seed,budget,epoch_full,val_macro_f1_full,epoch_first15,val_macro_f1_first15
+42,25.0,13.0,0.7462,13.0,0.7462
+43,15.0,15.0,0.7316,15.0,0.7316
+44,15.0,14.0,0.745,14.0,0.745

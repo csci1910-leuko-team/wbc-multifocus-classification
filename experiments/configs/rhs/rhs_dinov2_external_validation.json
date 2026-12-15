@@ -1,0 +1,87 @@
+{
+  "model": "rhs_dinov2_external_validation",
+  "author": "Rejuyan Hossain Shawon",
+  "notebook": "15-rhs-dinov2-external-validation-6class-8class.ipynb",
+  "execution": "notebook_only",
+  "runtime": "Kaggle",
+  "seeds": [
+    42
+  ],
+  "training": false,
+  "source_config": "rhs_dinov2_single_pretrained.json",
+  "checkpoint": "best_model.pt",
+  "checkpoint_epoch": 16,
+  "backbone": "facebook/dinov2-small",
+  "focus_level": 0,
+  "classes": 18,
+  "dataset": "Bodzas Czech WBC",
+  "dataset_download": "https://ndownloader.figshare.com/files/40260787",
+  "size": 224,
+  "batch_size": 16,
+  "num_workers": 2,
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "protocols": {
+    "strict": {
+      "classes": 6,
+      "images": 10426,
+      "mapping": {
+        "Neutrophile Segment": "seg_neutrophil",
+        "Neutrophile Band": "band_neutrophil",
+        "Basophile": "basophil",
+        "Eosinophile": "eosinophil",
+        "Lymphocyte": "lymphocyte",
+        "Monocyte": "monocyte"
+      }
+    },
+    "extended": {
+      "classes": 8,
+      "images": 16027,
+      "mapping": {
+        "Neutrophile Segment": "seg_neutrophil",
+        "Neutrophile Band": "band_neutrophil",
+        "Basophile": "basophil",
+        "Eosinophile": "eosinophil",
+        "Lymphocyte": "lymphocyte",
+        "Monocyte": "monocyte",
+        "Lymphoblast": "blast",
+        "Myeloblast": "blast",
+        "Normoblast": "n_rbc"
+      },
+      "provisional_source_labels": [
+        "Lymphoblast",
+        "Myeloblast",
+        "Normoblast"
+      ]
+    }
+  },
+  "source_class_counts": {
+    "Neutrophile Segment": 3201,
+    "Lymphocyte": 3046,
+    "Lymphoblast": 2557,
+    "Myeloblast": 2534,
+    "Monocyte": 2040,
+    "Basophile": 1023,
+    "Eosinophile": 1017,
+    "Normoblast": 510,
+    "Neutrophile Band": 99
+  },
+  "prediction_space": "original 18 classes; no restriction or renormalization",
+  "unmatched_predictions": "count as incorrect",
+  "macro_metrics": "shared target classes only",
+  "ece_bins": 15,
+  "confidence_threshold": 0.9,
+  "calibration": "raw softmax; no external fitting",
+  "run_status": "external_evaluation_completed",
+  "notes": "Single checkpoint; no retraining; protocols are overlapping subsets, not independent runs."
+}

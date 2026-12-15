@@ -1,0 +1,39 @@
+{
+  "model": "rhs_dinov2_multiseed_analysis",
+  "author": "Rejuyan Hossain Shawon",
+  "notebook": "16-rhs-dinov2-multiseed-analysis.ipynb",
+  "execution": "notebook_only",
+  "analysis_only": true,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "source_configs": [
+    "rhs_dinov2_multi_pretrained_v2.json",
+    "rhs_dinov2_multi_pretrained_v2_seed43.json",
+    "rhs_dinov2_multi_pretrained_v2_seed44.json"
+  ],
+  "training_budgets": {
+    "42": 25,
+    "43": 15,
+    "44": 15
+  },
+  "selected_epochs": {
+    "42": 13,
+    "43": 15,
+    "44": 14
+  },
+  "checkpoint_selection": "original best validation macro-F1 per seed",
+  "partition": "fixed test",
+  "test_cells": 3657,
+  "aggregation": "arithmetic mean and sample standard deviation (ddof=1)",
+  "source_result_archive": "dinov2_multiseed_results(1).zip",
+  "source_result_files": [
+    "test_by_seed.csv",
+    "test_summary.csv",
+    "checkpoint_selection.csv"
+  ],
+  "run_status": "analysis_completed",
+  "notes": "Descriptive mixed-budget comparison, not a controlled equal-budget seed-only experiment. No new training or inference. All selected epochs within first 15."
+}
