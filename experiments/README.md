@@ -28,11 +28,38 @@ CNN settings (all four configurations): AdamW, learning rate 0.001, weight decay
 | 2026-11-23 | Mohammed Zaid | Larger CNN v2 | 96×96, 10 planes, 30 channels, 8 residual blocks; CNN settings | 43 | Development macro-F1 0.485 | Selected epoch 12;  |
 | 2026-11-23 | Mohammed Zaid | Larger CNN v2 | 96×96, 10 planes, 30 channels, 8 residual blocks; CNN settings | 44 | Development macro-F1 0.544 | Selected epoch 12;  |
 
+## Final Park test runs and analysis
+
+These runs use the 3,657-cell Park test partition. The scratch models select checkpoints and confidence policies on the full 4,075-cell validation set. The earlier audit table below uses a separate evaluation population. [Final report and metrics](../reports/final_report.md#52-main-results)
+
+| Run date (UTC) | Author | Model, settings and evidence | Seed | Selected checkpoint or metric |
+|---|---|---|---:|---|
+| 2026-12-15 | Mohammed Zaid | [Larger CNN v1](../notebooks/2-mz-larger-cnn-single-focus.ipynb), 96 px, one plane, AdamW 0.001, up to 12 epochs | 42 | Epoch 6, validation macro-F1 0.426 |
+| 2026-12-15 | Mohammed Zaid | Larger CNN v1, same settings | 43 | Epoch 11, validation macro-F1 0.511 |
+| 2026-12-15 | Mohammed Zaid | Larger CNN v1, same settings | 44 | Epoch 7, validation macro-F1 0.492 |
+| 2026-12-15 | Mohammed Zaid | [Larger CNN v2](../notebooks/2.1-mz-larger-cnn-multi-focus.ipynb), 96 px, 10 planes, AdamW 0.001, up to 12 epochs | 42 | Epoch 12, validation macro-F1 0.617 |
+| 2026-12-15 | Mohammed Zaid | Larger CNN v2, same settings | 43 | Epoch 12, validation macro-F1 0.498 |
+| 2026-12-15 | Mohammed Zaid | Larger CNN v2, same settings | 44 | Epoch 12, validation macro-F1 0.570 |
+| Available by 2026-12-01 | Mohammed Zaid | [R(2+1)D-18](../notebooks/3-sr-mz-r2plus1d18-multi-focus.ipynb), Kinetics-400, 96 px, 10 planes, batch 16 effective, up to 8 epochs | 42 | Saved validation-selected checkpoint, included in test summary |
+| Available by 2026-12-01 | Mohammed Zaid | R(2+1)D-18, same settings | 43 | Epoch 7, validation macro-F1 0.731 |
+| Available by 2026-12-01 | Mohammed Zaid | R(2+1)D-18, same settings | 44 | Epoch 8, validation macro-F1 0.717 |
+| Date not recorded | Mohammed Zaid | [3D ridge probes](../notebooks/3.1-mz-r2plus1d18-linear-probes.ipynb), frozen layer features, Park validation evaluation | 42, 43 | Per-layer R² from the saved probe outputs |
+| Date not recorded | Syed Rahman | [Bodzas shared-label evaluation](../notebooks/7-sr-dinov2-bodzas-external.ipynb), frozen single-focus DINOv2, eight mapped classes | 42 | Park shared subset 87.15% accuracy, Bodzas 61.13%, with calibrated and raw policies recorded separately |
+
+The executed Larger CNN and 3D CNN notebooks print aggregate test performance across seeds. Individual classifications and training artifacts are saved by the notebooks to their run directories. The [figure inventory](../reports/figures/index.csv) links representative errors, test confusion, calibration, risk–coverage, training histories and interpretability outputs to individual notebook cells.
+
 ## Gradient boosting final test
 
 The [executed notebook](../notebooks/1-mz-gradient-boosting.ipynb) scored 50.63% ± 0.65 pp accuracy and 27.10% ± 1.60 pp macro-F1 across seeds 42, 43 and 44 on the 3,657 held-out Park test cells. See the [per-seed metrics](gradient_boosting_test_results/test_metrics.csv) and [archived validation notebook](<../notebooks/(OLD) 1-mz-gradient-boosting.ipynb>).
 
-## Aggregate results (three seeds, mean ± SD)
+
+| Run date (UTC) | Author | Seed | Boosting iterations | Test accuracy | Test macro-F1 |
+|---|---|---:|---:|---:|---:|
+| 2026-12-15 | Mohammed Zaid | 42 | 26 | 51.16% | 28.19% |
+| 2026-12-15 | Mohammed Zaid | 43 | 19 | 49.90% | 25.27% |
+| 2026-12-15 | Mohammed Zaid | 44 | 21 | 50.83% | 27.83% |
+
+## Historical validation and audit results (three seeds, mean ± SD)
 
 | Model | Evaluation subset | Accuracy | Macro-F1 | Notes |
 |---|---|---:|---:|---|

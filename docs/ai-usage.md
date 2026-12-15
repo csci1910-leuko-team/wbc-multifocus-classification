@@ -33,6 +33,8 @@ OpenAI ChatGPT and Codex assisted Mohammed Zaid with this project. The table rec
 | Codex | Regenerating plots from saved experimental artifacts, preparing draft slides and assisting with text for the proposal and repository documentation. | The team chose which plots and models to present and edited the proposal. Error bars use the sample standard deviation across the available, comparable seeds. The saved experiment outputs supply the values shown in the plots. |
 | Codex | Drafting the notebook index, the interpretability plan and this log, and adapting the Larger CNN notebooks for the final Park test protocol and plotting the saved results. | The final runs preserve the architecture and fixed split. They use the full validation set for model selection and report final metrics on held-out test cells. The assisted additions are identified in the notebook code and described in this log. |
 
+Codex also assisted with the final report draft, the held-out gradient boosting rerun notebook and the submission audit. The authors selected the experiments and supplied the archived outputs. The audit exported figures from executed notebooks and checked the main table against recorded metrics.
+
 ### Code and artifact references
 
 - [Gradient boosting and SHAP](../notebooks/1-mz-gradient-boosting.ipynb)

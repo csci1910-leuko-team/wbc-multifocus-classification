@@ -114,6 +114,10 @@ Always predicting the training majority class, segmented neutrophil, gives **0.0
   - Adebayo, J., et al. (2018). *Sanity checks for saliency maps*. NeurIPS. [Paper](https://arxiv.org/abs/1810.03292)
   - Guo, C., Pleiss, G., Sun, Y., & Weinberger, K. Q. (2017). *On calibration of modern neural networks*. ICML. [Paper](https://proceedings.mlr.press/v70/guo17a.html)
 
+## Final implementation
+
+The completed project uses the fixed Park split and reports gradient boosting, the Larger CNN pair, R(2+1)D-18, DINOv2 and ResNet-34. The executed focal-plane study tests count and ordering on DINOv2. The single-focus DINOv2 checkpoint was assessed on Bodzas. Interpretability evidence includes SHAP, Grad-CAM, blur controls and linear probes. [Final report](../reports/final_report.md) · [Experiment log](../experiments/README.md)
+
 ### Before you submit
 
 - [ ] Proposal sections, work-stream owners and evaluation plans recorded.
