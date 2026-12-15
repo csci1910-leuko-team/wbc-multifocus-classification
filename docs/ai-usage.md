@@ -1,19 +1,36 @@
-# AI usage log
+# AI usage disclosure
 
-OpenAI ChatGPT and Codex assisted Mohammed Zaid with this project. The table records the known uses for his work and the shared repository.
+Project: Selective White Blood Cell Classification Using Multi-Focus Microscopy Images
 
-| Tool | Used for | What the team chose, changed or checked |
-|---|---|---|
-| ChatGPT | Discussing selective classification, focal-plane comparisons, candidate backbones and interpretability methods. | The team used the shared slide split, chose confidence thresholding and risk–coverage analysis, and selected SHAP, Grad-CAM with occlusion, and frozen-feature linear probes for different questions. |
-| Codex | Drafting and revising Colab notebook code for gradient boosting, the scratch CNNs, the R(2+1)D-18 pipeline and linear probes. Also assisted with checkpoint recovery, multi-seed training wrappers and local reproducibility checks. | Team members executed the training and analysis notebooks in Colab, supplied the resulting artifacts and decided which runs to include. The original Larger CNN runs remain available with their outputs. |
-| Codex | Regenerating plots from saved experimental artifacts, preparing draft slides and assisting with text for the proposal and repository documentation. | The team chose which plots and models to present and edited the proposal. Error bars use the sample standard deviation across the available, comparable seeds. The saved experiment outputs supply the values shown in the plots. |
-| Codex | Drafting the notebook index, the interpretability plan and this log, and adding the configuration and plotting-only export to the Larger CNN reproduction notebooks. | The original model code, data assignments and evaluation populations were carried into the reproduction notebooks. The assisted additions are identified in the notebook code and described in this log. |
+## Original team plan
 
-## Code and artifact references
+The following statement is preserved verbatim from Section 11 of [docs/proposal.md](proposal.md):
 
-- [Gradient boosting and SHAP](../notebooks/01-mz-gradient-boosting.ipynb)
-- [Larger CNN v1 Colab reproduction](../notebooks/02.1-mz-larger-cnn-single-focus-colab.ipynb) and [Larger CNN v2 Colab reproduction](../notebooks/03.1-mz-larger-cnn-multi-focus-colab.ipynb)
-- [R(2+1)D-18 training](../notebooks/06-sr-mz-r2plus1d18-multi-focus.ipynb), [linear probes](../notebooks/18-mz-r2plus1d18-linear-probes.ipynb) and [optional spatial interpretability](../notebooks/19-mz-r2plus1d18-validation-interpretability.ipynb)
-- [DINOv2 continuation](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb) and [ResNet-34 continuation](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) wrap existing teammate architectures and training protocols.
+- **Planned AI use** — Use ChatGPT and Codex for code, diagrams and proposal drafting. Record the tool, purpose, files and team verification in docs/ai-usage.md.
 
-Additional AI use in teammate-authored notebooks should be recorded by the contributors who can verify it. The team is responsible for reviewing assisted code, checking its results and citing the papers, data and pretrained weights used in the project.
+This is a planning statement, not confirmation of individual tool use.
+
+## Rejuyan Hossain Shawon (@Rejuyan-Hossain-Shawon)
+
+Primary role: experimentation. Tool used: ChatGPT.
+
+| Purpose | Relevant files | Assistance retained | Adaptation and verification |
+| --- | --- | --- | --- |
+| Model implementation and debugging | [DINOv2 and ResNet-34 notebooks](../notebooks/) (07–13) | Assistance with notebook code, training and evaluation workflows, and debugging | Experiments use the team's fixed split, 18-class task and single- or multi-focus input settings. Executed notebook outputs are the evidence for reported results. |
+| Focal-plane ablation | [14-rhs-dinov2-ablation-study.ipynb](../notebooks/14-rhs-dinov2-ablation-study.ipynb) | Assistance with experimental code and interpretation | The evaluation uses the trained multi-focus checkpoint and inference-time subsets; selection on validation is distinguished from test evaluation. Reduced image count is not claimed as measured runtime improvement. |
+| External evaluation | [15-rhs-dinov2-external-validation-6class-8class.ipynb](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) | Assistance with evaluation design, class mapping and interpretation | Strict six-class and extended eight-class protocols are reported separately; the original 18-output model is evaluated without retraining. |
+| Multi-seed analysis | [Experiment log](../experiments/README.md) and [result records](../experiments/results.csv) | Assistance organizing seed results and summary statistics | Seeds 42, 43 and 44 are distinguished, including their unequal epoch budgets. Original numerical evidence is retained separately from consolidated summaries. |
+| Repository documentation | [experiments/README.md](../experiments/README.md), [models/README.md](../models/README.md), [interpretability_plan.md](interpretability_plan.md), configurations and figure index | Assistance drafting documentation, organizing artifacts and preparing GitHub upload instructions | Existing teammate contributions are retained; notebook-based experiments are distinguished from the shared pipeline. Documentation does not establish fresh runtime reproduction. |
+
+ChatGPT assistance does not constitute experimental evidence. Reported numerical results must be traceable to executed notebooks or original result files. No additional training or evaluation is claimed as part of the documentation work.
+
+### Verification and remaining disclosure checks
+
+- Review this disclosure before committing and correct any inaccurate description of assistance retained or modifications made.
+- Identify AI-drafted code at the relevant code locations using comments or docstrings, as required by the assignment. Complete cell-level attribution has not been verified.
+- Be prepared to explain model design, preprocessing, split handling, evaluation protocols and reported metrics independently.
+- Summarize the confirmed disclosure in the final report's AI-use statement.
+
+## Other team members
+
+Mohammed Zaid and Syed Rahman: individual actual AI usage, retained outputs and modifications are to be documented by the respective authors. The original team plan above is preserved; no individual tool usage is inferred from it.
