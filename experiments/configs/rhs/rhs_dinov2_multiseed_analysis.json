@@ -1,7 +1,7 @@
 {
   "model": "rhs_dinov2_multiseed_analysis",
   "author": "Rejuyan Hossain Shawon",
-  "notebook": "16-rhs-dinov2-multiseed-analysis.ipynb",
+  "notebook": "4.4-rhs-dinov2-multiseed-analysis.ipynb",
   "execution": "notebook_only",
   "analysis_only": true,
   "seeds": [

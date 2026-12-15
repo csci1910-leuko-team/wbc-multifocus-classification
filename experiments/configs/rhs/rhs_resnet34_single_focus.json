@@ -1,6 +1,6 @@
 {
   "model": "rhs_resnet34_single_focus",
-  "notebook": "12-rhs-resnet34-single-focus.ipynb",
+  "notebook": "5-rhs-resnet34-single-focus.ipynb",
   "author": "Rejuyan Hossain Shawon",
   "execution": "notebook_only",
   "seeds": [

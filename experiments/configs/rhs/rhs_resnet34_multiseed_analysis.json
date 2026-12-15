@@ -1,7 +1,7 @@
 {
   "model": "rhs_resnet34_multiseed_analysis",
   "author": "Rejuyan Hossain Shawon",
-  "notebook": "17-rhs-resnet34-multiseed-analysis.ipynb",
+  "notebook": "5.3-rhs-resnet34-multiseed-analysis.ipynb",
   "execution": "notebook_only",
   "analysis_only": true,
   "seeds": [

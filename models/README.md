@@ -22,17 +22,17 @@ The following inventory records the original notebook-defined output directories
 
 | Training notebook | Output directory under `WBC_MultiFocus/` | Seed | Best epoch | Architecture / input |
 |---|---|---:|---:|---|
-| [07-rhs-dinov2-single-scratch.ipynb](../notebooks/07-rhs-dinov2-single-scratch.ipynb) | `DINOv2_FromScratch_Focus0` | 42 | 20 | Random; RGB plane 0 |
-| [08-rhs-dinov2-multi-scratch.ipynb](../notebooks/08-rhs-dinov2-multi-scratch.ipynb) | `DINOv2_FromScratch_10Focus` | 42 | 21 | Random; 30-channel stack |
-| [09-rhs-dinov2-single-pretrained.ipynb](../notebooks/09-rhs-dinov2-single-pretrained.ipynb) | `DINOv2_Pretrained_Focus0` | 42 | 16 | Pretrained; RGB plane 0 |
-| [10-rhs-dinov2-multi-pretrained-v1.ipynb](../notebooks/10-rhs-dinov2-multi-pretrained-v1.ipynb) | `DINOv2_Pretrained_10Focus` | 42 | 19 | Pretrained; 30-channel stack |
-| [11-rhs-dinov2-multi-pretrained-v2.ipynb](../notebooks/11-rhs-dinov2-multi-pretrained-v2.ipynb) | `DINOv2_Pretrained_10Focus_Attention` | 42 | 13 | Pretrained; shared RGB attention |
-| [11-rhs-dinov2-multi-pretrained-v2-seed43.ipynb](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seed43.ipynb) | `DINOv2_Pretrained_10Focus_Attention_seed43` | 43 | 15 | Pretrained; shared RGB attention |
-| [11-rhs-dinov2-multi-pretrained-v2-seed44.ipynb](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seed44.ipynb) | `DINOv2_Pretrained_10Focus_Attention_seed44` | 44 | 14 | Pretrained; shared RGB attention |
-| [12-rhs-resnet34-single-focus.ipynb](../notebooks/12-rhs-resnet34-single-focus.ipynb) | `ResNet34_Pretrained_Focus0` | 42 | 24 | ImageNet; RGB plane 0 |
-| [13-rhs-resnet34-multi-focus.ipynb](../notebooks/13-rhs-resnet34-multi-focus.ipynb) | `ResNet34_Pretrained_10Focus_Attention` | 42 | 16 | ImageNet; shared RGB attention |
-| [13-rhs-resnet34-multi-focus-seeds43-44.ipynb](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) | `ResNet34_Pretrained_10Focus_Attention_seed43` | 43 | 15 | ImageNet; shared RGB attention |
-| [13-rhs-resnet34-multi-focus-seeds43-44.ipynb](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) | `ResNet34_Pretrained_10Focus_Attention_seed44` | 44 | 15 | ImageNet; shared RGB attention |
+| [07-rhs-dinov2-single-scratch.ipynb](<../notebooks/(OLD) 07-rhs-dinov2-single-scratch.ipynb>) | `DINOv2_FromScratch_Focus0` | 42 | 20 | Random; RGB plane 0 |
+| [08-rhs-dinov2-multi-scratch.ipynb](<../notebooks/(OLD) 08-rhs-dinov2-multi-scratch.ipynb>) | `DINOv2_FromScratch_10Focus` | 42 | 21 | Random; 30-channel stack |
+| [4-rhs-dinov2-single-pretrained.ipynb](../notebooks/4-rhs-dinov2-single-pretrained.ipynb) | `DINOv2_Pretrained_Focus0` | 42 | 16 | Pretrained; RGB plane 0 |
+| [10-rhs-dinov2-multi-pretrained-v1.ipynb](<../notebooks/(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb>) | `DINOv2_Pretrained_10Focus` | 42 | 19 | Pretrained; 30-channel stack |
+| [4.1-rhs-dinov2-multi-pretrained-v2-seed42.ipynb](../notebooks/4.1-rhs-dinov2-multi-pretrained-v2-seed42.ipynb) | `DINOv2_Pretrained_10Focus_Attention` | 42 | 13 | Pretrained; shared RGB attention |
+| [4.2-rhs-dinov2-multi-pretrained-v2-seed43.ipynb](../notebooks/4.2-rhs-dinov2-multi-pretrained-v2-seed43.ipynb) | `DINOv2_Pretrained_10Focus_Attention_seed43` | 43 | 15 | Pretrained; shared RGB attention |
+| [4.3-rhs-dinov2-multi-pretrained-v2-seed44.ipynb](../notebooks/4.3-rhs-dinov2-multi-pretrained-v2-seed44.ipynb) | `DINOv2_Pretrained_10Focus_Attention_seed44` | 44 | 14 | Pretrained; shared RGB attention |
+| [5-rhs-resnet34-single-focus.ipynb](../notebooks/5-rhs-resnet34-single-focus.ipynb) | `ResNet34_Pretrained_Focus0` | 42 | 24 | ImageNet; RGB plane 0 |
+| [5.1-rhs-resnet34-multi-focus-seed42.ipynb](../notebooks/5.1-rhs-resnet34-multi-focus-seed42.ipynb) | `ResNet34_Pretrained_10Focus_Attention` | 42 | 16 | ImageNet; shared RGB attention |
+| [5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb](../notebooks/5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb) | `ResNet34_Pretrained_10Focus_Attention_seed43` | 43 | 15 | ImageNet; shared RGB attention |
+| [5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb](../notebooks/5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb) | `ResNet34_Pretrained_10Focus_Attention_seed44` | 44 | 15 | ImageNet; shared RGB attention |
 
 Each training notebook saves `best_model.pt` (selected by validation macro-F1) and `last_checkpoint.pt` (for training continuation). Do not substitute the last checkpoint for the selected checkpoint. Original seed-42 runtime root: `/kaggle/working/WBC_MultiFocus/`; additional seeds 43 and 44: `/content/WBC_MultiFocus/`. These temporary paths may no longer exist.
 
@@ -49,10 +49,10 @@ Each training notebook saves `best_model.pt` (selected by validation macro-F1) a
 
 | Experiment | Required source checkpoint or evidence |
 |---|---|
-| [Focal-plane ablation](../notebooks/14-rhs-dinov2-ablation-study.ipynb) | DINOv2 V2 seed 42, epoch 13; inference-only focal subsets, no new training. Notebook also expects `data_split.csv`, `multifocus_manifest.csv`, `experiment_config.json`, `test_outputs.npz`, and `test_metrics.csv`. |
-| [External validation](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) | Pretrained single-focus DINOv2 seed 42, epoch 16; notebook input `/kaggle/input/datasets/rejuyanhossainshawon/single-model/best_model.pt`. Access to that private or external input is not verified. Frozen model, Bodzas strict six-class and extended eight-class protocols, original 18-class output space, no retraining. |
-| [DINOv2 multi-seed analysis](../notebooks/16-rhs-dinov2-multiseed-analysis.ipynb) | Existing seeds 42/43/44, selected epochs 13/15/14; [saved CSV evidence](../experiments/dinov2_multiseed_results/). |
-| [ResNet-34 multi-seed analysis](../notebooks/17-rhs-resnet34-multiseed-analysis.ipynb) | Existing seeds 42/43/44, selected epochs 16/15/15; [saved CSV evidence](../experiments/resnet34_multiseed_results/). |
+| [Focal-plane ablation](../notebooks/6-rhs-dinov2-ablation-study.ipynb) | DINOv2 V2 seed 42, epoch 13; inference-only focal subsets, no new training. Notebook also expects `data_split.csv`, `multifocus_manifest.csv`, `experiment_config.json`, `test_outputs.npz`, and `test_metrics.csv`. |
+| [External validation](../notebooks/7.1-rhs-dinov2-external-validation-6class-8class.ipynb) | Pretrained single-focus DINOv2 seed 42, epoch 16; notebook input `/kaggle/input/datasets/rejuyanhossainshawon/single-model/best_model.pt`. Access to that private or external input is not verified. Frozen model, Bodzas strict six-class and extended eight-class protocols, original 18-class output space, no retraining. |
+| [DINOv2 multi-seed analysis](../notebooks/4.4-rhs-dinov2-multiseed-analysis.ipynb) | Existing seeds 42/43/44, selected epochs 13/15/14; [saved CSV evidence](../experiments/dinov2_multiseed_results/). |
+| [ResNet-34 multi-seed analysis](../notebooks/5.3-rhs-resnet34-multiseed-analysis.ipynb) | Existing seeds 42/43/44, selected epochs 16/15/15; [saved CSV evidence](../experiments/resnet34_multiseed_results/). |
 
 The analysis notebooks aggregate existing results rather than train new models. For future checkpoint retrieval, retain the original run directory, selected and last checkpoint, configuration, class mapping, split and manifest, training history, validation and test predictions/logits, calibration settings, metrics and figures. Record a SHA-256 checksum for each recovered checkpoint and confirm its seed and selected epoch before use. No checkpoint hashes or fresh inference parity are asserted here because weight files were not supplied.
 

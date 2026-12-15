@@ -55,15 +55,15 @@ Common training settings: 224 × 224 RGB planes, 18 classes, seed 42, 25 epochs,
 |---|---|---|---|---:|---|---:|---:|---|
 | 2026-11-22 | Rejuyan Hossain Shawon | [DINOv2 scratch, focus 0](<../notebooks/(OLD) 07-rhs-dinov2-single-scratch.ipynb>) | [JSON](configs/rhs/rhs_dinov2_single_scratch.json) | 42 | 20 / 0.4043 | 0.6421 | 0.4703 | Random initialization |
 | 2026-11-22 | Rejuyan Hossain Shawon | [DINOv2 scratch, 10 planes](<../notebooks/(OLD) 08-rhs-dinov2-multi-scratch.ipynb>) | [JSON](configs/rhs/rhs_dinov2_multi_scratch.json) | 42 | 21 / 0.4852 | 0.6973 | 0.5277 | 30-channel stacking |
-| 2026-11-22 | Rejuyan Hossain Shawon | [DINOv2 pretrained, focus 0](../notebooks/09-rhs-dinov2-single-pretrained.ipynb) | [JSON](configs/rhs/rhs_dinov2_single_pretrained.json) | 42 | 16 / 0.6913 | 0.8329 | 0.7149 | Full fine-tuning |
+| 2026-11-22 | Rejuyan Hossain Shawon | [DINOv2 pretrained, focus 0](../notebooks/4-rhs-dinov2-single-pretrained.ipynb) | [JSON](configs/rhs/rhs_dinov2_single_pretrained.json) | 42 | 16 / 0.6913 | 0.8329 | 0.7149 | Full fine-tuning |
 | 2026-11-22 | Rejuyan Hossain Shawon | [DINOv2 pretrained V1, 10 planes](<../notebooks/(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb>) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v1.json) | 42 | 19 / 0.6127 | 0.7944 | 0.6816 | Original 30-channel approach |
-| 2026-11-27 | Rejuyan Hossain Shawon | [DINOv2 pretrained V2, 10 planes](../notebooks/11-rhs-dinov2-multi-pretrained-v2.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2.json) | 42 | 13 / 0.7462 | 0.8603 | 0.7507 | Shared RGB backbone; attention pooling |
-| 2026-11-29 | Rejuyan Hossain Shawon | [ResNet-34 pretrained, focus 0](../notebooks/12-rhs-resnet34-single-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_single_focus.json) | 42 | 24 / 0.6081 | 0.8042 | 0.6936 | ImageNet-1K V1 |
-| 2026-11-29 | Rejuyan Hossain Shawon | [ResNet-34 pretrained, 10 planes](../notebooks/13-rhs-resnet34-multi-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus.json) | 42 | 16 / 0.6408 | 0.8195 | 0.7233 | Shared RGB backbone; attention pooling |
+| 2026-11-27 | Rejuyan Hossain Shawon | [DINOv2 pretrained V2, 10 planes](../notebooks/4.1-rhs-dinov2-multi-pretrained-v2-seed42.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2.json) | 42 | 13 / 0.7462 | 0.8603 | 0.7507 | Shared RGB backbone; attention pooling |
+| 2026-11-29 | Rejuyan Hossain Shawon | [ResNet-34 pretrained, focus 0](../notebooks/5-rhs-resnet34-single-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_single_focus.json) | 42 | 24 / 0.6081 | 0.8042 | 0.6936 | ImageNet-1K V1 |
+| 2026-11-29 | Rejuyan Hossain Shawon | [ResNet-34 pretrained, 10 planes](../notebooks/5.1-rhs-resnet34-multi-focus-seed42.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus.json) | 42 | 16 / 0.6408 | 0.8195 | 0.7233 | Shared RGB backbone; attention pooling |
 
 ### Focal-plane ablation
 
-[Notebook 14](../notebooks/14-rhs-dinov2-ablation-study.ipynb) · [Configuration](configs/rhs/rhs_dinov2_ablation_study.json). Author: Rejuyan Hossain Shawon. Run date (UTC): 2026-12-05. Uses the frozen seed-42 V2 checkpoint (epoch 13), cached features and validation macro-F1 to select fixed subsets. No retraining.
+[Notebook 6](../notebooks/6-rhs-dinov2-ablation-study.ipynb) · [Configuration](configs/rhs/rhs_dinov2_ablation_study.json). Author: Rejuyan Hossain Shawon. Run date (UTC): 2026-12-05. Uses the frozen seed-42 V2 checkpoint (epoch 13), cached features and validation macro-F1 to select fixed subsets. No retraining.
 
 | Fixed subset | Test accuracy (%) | Test macro-F1 (%) |
 |---|---:|---:|
@@ -72,11 +72,11 @@ Common training settings: 224 × 224 RGB planes, 18 classes, seed 42, 25 epochs,
 | [1, 2, 3, 5, 6] | 85.8080 | 76.2280 |
 | All 10 | 86.0268 | 75.0616 |
 
-The exhaustive search evaluated 120 three-plane combinations on validation and selected [3, 5, 6]. Six tested order configurations had 100% test prediction agreement. The three-plane subset uses 70% fewer input images, not a measured runtime reduction. The restored baseline has minor numerical differences from notebook 11; use the restored baseline for within-ablation comparisons.
+The exhaustive search evaluated 120 three-plane combinations on validation and selected [3, 5, 6]. Six tested order configurations had 100% test prediction agreement. The three-plane subset uses 70% fewer input images, not a measured runtime reduction. The restored baseline has minor numerical differences from notebook 4.1; use the restored baseline for within-ablation comparisons.
 
 ### Reproduction and limitations
 
-- Use the linked executed notebooks and their JSON records. Run cells in order on a Kaggle GPU environment with the shared split, dataset access and required dependencies; notebook 14 additionally requires the original V2 checkpoint backup. See the notebook-specific paths and instructions.
+- Use the linked executed notebooks and their JSON records. Run cells in order on a Kaggle GPU environment with the shared split, dataset access and required dependencies; notebook 6 additionally requires the original V2 checkpoint backup. See the notebook-specific paths and instructions.
 - The `configs/rhs/` JSON files document notebook runs; they are not yet executable by the shared CLI. Fresh-environment reproduction and exact dependency versions have not been verified.
 - The original single-seed experiments and ablation remain single-seed results. The two multi-focus models now have three-seed descriptive summaries below; unequal training budgets limit inference about seed variability. No statistical significance is established.
 - The validation-selected 80% coverage target does not guarantee 80% test coverage. Calibration and blast-recall tradeoffs are documented in the notebooks. Focal-count comparisons across separately trained architectures may also change fusion or parameter count.
@@ -90,14 +90,14 @@ The four new runs retain the original 25-epoch cosine scheduler but stop after 1
 
 | Run date (UTC) | Author | Model / notebook | Configuration | Seed | Epoch budget | Best epoch / validation macro-F1 | Test accuracy | Test macro-F1 |
 |---|---|---|---|---:|---:|---|---:|---:|
-| 2026-12-14 | Rejuyan Hossain Shawon | [DINOv2 V2](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seed43.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2_seed43.json) | 43 | 15 | 15 / 0.7316 | 0.8663 | 0.7532 |
-| 2026-12-14 | Rejuyan Hossain Shawon | [DINOv2 V2](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seed44.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2_seed44.json) | 44 | 15 | 14 / 0.7450 | 0.8564 | 0.7488 |
-| 2026-12-14 | Rejuyan Hossain Shawon | [ResNet-34 multi-focus](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus_seed43.json) | 43 | 15 | 15 / 0.6127 | 0.8075 | 0.7079 |
-| 2026-12-14 | Rejuyan Hossain Shawon | [ResNet-34 multi-focus](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus_seed44.json) | 44 | 15 | 15 / 0.6273 | 0.8149 | 0.7228 |
+| 2026-12-14 | Rejuyan Hossain Shawon | [DINOv2 V2](../notebooks/4.2-rhs-dinov2-multi-pretrained-v2-seed43.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2_seed43.json) | 43 | 15 | 15 / 0.7316 | 0.8663 | 0.7532 |
+| 2026-12-14 | Rejuyan Hossain Shawon | [DINOv2 V2](../notebooks/4.3-rhs-dinov2-multi-pretrained-v2-seed44.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2_seed44.json) | 44 | 15 | 14 / 0.7450 | 0.8564 | 0.7488 |
+| 2026-12-14 | Rejuyan Hossain Shawon | [ResNet-34 multi-focus](../notebooks/5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus_seed43.json) | 43 | 15 | 15 / 0.6127 | 0.8075 | 0.7079 |
+| 2026-12-14 | Rejuyan Hossain Shawon | [ResNet-34 multi-focus](../notebooks/5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus_seed44.json) | 44 | 15 | 15 / 0.6273 | 0.8149 | 0.7228 |
 
 ### Three-seed test analysis
 
-Author: Rejuyan Hossain Shawon. Analysis dates (UTC): 2026-12-14 for both analyses. [DINOv2 analysis](../notebooks/16-rhs-dinov2-multiseed-analysis.ipynb) ([config](configs/rhs/rhs_dinov2_multiseed_analysis.json)); [ResNet-34 analysis](../notebooks/17-rhs-resnet34-multiseed-analysis.ipynb) ([config](configs/rhs/rhs_resnet34_multiseed_analysis.json)). These aggregate existing runs, not additional training seeds. Values are mean ± sample SD (percentage points), from the supplied `test_summary.csv` files, on 3,657 Park test cells.
+Author: Rejuyan Hossain Shawon. Analysis dates (UTC): 2026-12-14 for both analyses. [DINOv2 analysis](../notebooks/4.4-rhs-dinov2-multiseed-analysis.ipynb) ([config](configs/rhs/rhs_dinov2_multiseed_analysis.json)); [ResNet-34 analysis](../notebooks/5.3-rhs-resnet34-multiseed-analysis.ipynb) ([config](configs/rhs/rhs_resnet34_multiseed_analysis.json)). These aggregate existing runs, not additional training seeds. Values are mean ± sample SD (percentage points), from the supplied `test_summary.csv` files, on 3,657 Park test cells.
 
 | Model | Accuracy (%) | Macro-F1 (%) | Macro-precision (%) | Macro-recall (%) | Weighted-F1 (%) | Macro-AUROC (%) |
 |---|---:|---:|---:|---:|---:|---:|
@@ -108,7 +108,7 @@ Seeds 42/43/44 have budgets 25/15/15. Selected epochs are 13/15/14 for DINOv2 an
 
 ### External validation — Bodzas Czech WBC (distribution-shift evaluation)
 
-Author: Rejuyan Hossain Shawon. Run date (UTC): 2026-12-14. [Notebook 15](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) · [configuration](configs/rhs/rhs_dinov2_external_validation.json). Frozen pretrained single-focus DINOv2 seed 42, epoch 16 (notebook 09), evaluated on Bodzas Czech WBC without retraining. Original 18-class prediction space is retained; unmatched predictions count as incorrect. Extended mapping includes provisional blast and nucleated-RBC mappings. The two protocols overlap and are not independent seeds.
+Author: Rejuyan Hossain Shawon. Run date (UTC): 2026-12-14. [Notebook 7.1](../notebooks/7.1-rhs-dinov2-external-validation-6class-8class.ipynb) · [configuration](configs/rhs/rhs_dinov2_external_validation.json). Frozen pretrained single-focus DINOv2 seed 42, epoch 16 (notebook 4), evaluated on Bodzas Czech WBC without retraining. Original 18-class prediction space is retained; unmatched predictions count as incorrect. Extended mapping includes provisional blast and nucleated-RBC mappings. The two protocols overlap and are not independent seeds.
 
 **Objective and protocol.** Evaluate generalization to a separate microscopy dataset using the Park-trained checkpoint, without external training or fine-tuning. The strict protocol uses six directly matched classes; the extended protocol adds two provisionally mapped target classes. Dataset auditing verified all 16,027 expected images, with no missing images in the extracted class counts.
 
@@ -145,4 +145,4 @@ Macro metrics use the shared target classes. The fixed 0.90 threshold uses raw s
 
 **Findings and responsible-AI implications.** The extended protocol has 10.20 percentage points lower accuracy than the strict protocol, but the cohorts and label mappings differ, so this is not an isolated causal effect of adding classes. At the fixed 0.90 confidence threshold, accepted accuracy rises to 87.16% and 77.69%, respectively, while coverage falls to 52.28% and 43.71%. The remaining images are deferred. This illustrates the accuracy–coverage tradeoff and the need for human review under distribution shift; high confidence alone does not establish clinical reliability. The original Park 18-class test accuracy (83.29%) is contextual only, not a matched-label estimate of the distribution-shift drop. A matched Park comparison and additional external checkpoints would be needed for stronger conclusions.
 
-**Saved evidence.** Notebook 15 exports the class mapping, external dataset manifest, external test metrics, per-class classification reports, confusion matrices, ROC curves, reliability and risk–coverage plots, selective prediction results, and evaluation configuration. These outputs support the external evaluation record; the original executed notebook remains the source of evidence. This evaluation is separate from the multi-focus three-seed summaries above.
+**Saved evidence.** Notebook 7.1 exports the class mapping, external dataset manifest, external test metrics, per-class classification reports, confusion matrices, ROC curves, reliability and risk–coverage plots, selective prediction results, and evaluation configuration. These outputs support the external evaluation record; the original executed notebook remains the source of evidence. This evaluation is separate from the multi-focus three-seed summaries above.

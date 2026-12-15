@@ -1,6 +1,6 @@
 {
   "model": "rhs_resnet34_multi_focus",
-  "notebook": "13-rhs-resnet34-multi-focus.ipynb",
+  "notebook": "5.1-rhs-resnet34-multi-focus-seed42.ipynb",
   "author": "Rejuyan Hossain Shawon",
   "execution": "notebook_only",
   "seeds": [

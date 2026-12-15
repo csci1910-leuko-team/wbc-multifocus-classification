@@ -35,10 +35,10 @@ OpenAI ChatGPT and Codex assisted Mohammed Zaid with this project. The table rec
 
 ### Code and artifact references
 
-- [Gradient boosting and SHAP](../notebooks/01-mz-gradient-boosting.ipynb)
-- [Larger CNN v1 final-test notebook](../notebooks/02-mz-larger-cnn-single-focus.ipynb) and [Larger CNN v2 final-test notebook](../notebooks/03-mz-larger-cnn-multi-focus.ipynb)
-- [R(2+1)D-18 training](../notebooks/06-sr-mz-r2plus1d18-multi-focus.ipynb), [linear probes](../notebooks/18-mz-r2plus1d18-linear-probes.ipynb) and [optional spatial interpretability](../notebooks/19-mz-r2plus1d18-validation-interpretability.ipynb)
-- [DINOv2 continuation](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb) and [ResNet-34 continuation](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) wrap existing teammate architectures and training protocols.
+- [Gradient boosting and SHAP](../notebooks/1-mz-gradient-boosting.ipynb)
+- [Larger CNN v1 final-test notebook](../notebooks/2-mz-larger-cnn-single-focus.ipynb) and [Larger CNN v2 final-test notebook](../notebooks/2.1-mz-larger-cnn-multi-focus.ipynb)
+- [R(2+1)D-18 training](../notebooks/3-sr-mz-r2plus1d18-multi-focus.ipynb), [linear probes](../notebooks/3.1-mz-r2plus1d18-linear-probes.ipynb) and [optional spatial interpretability](../notebooks/3.2-mz-r2plus1d18-validation-interpretability.ipynb)
+- [DINOv2 continuation](../notebooks/4.5-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb) and [ResNet-34 continuation](../notebooks/5.2-rhs-resnet34-multi-focus-seeds43-44.ipynb) wrap existing teammate architectures and training protocols.
 
 ## Syed Rahman
 

@@ -1,6 +1,6 @@
 {
   "model": "rhs_dinov2_ablation_study",
-  "notebook": "14-rhs-dinov2-ablation-study.ipynb",
+  "notebook": "6-rhs-dinov2-ablation-study.ipynb",
   "author": "Rejuyan Hossain Shawon",
   "execution": "notebook_only",
   "seeds": [
@@ -30,7 +30,7 @@
   "backbone": "facebook/dinov2-small",
   "fusion": "attention_pooling",
   "checkpoint": "best_model.pt",
-  "reference_notebook": "11-rhs-dinov2-multi-pretrained-v2.ipynb",
+  "reference_notebook": "4.1-rhs-dinov2-multi-pretrained-v2-seed42.ipynb",
   "training": false,
   "backbone_chunk_size": 16,
   "augmentation": false,

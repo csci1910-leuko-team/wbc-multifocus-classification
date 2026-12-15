@@ -1,6 +1,6 @@
 {
   "model": "gradient_boosting",
-  "notebook": "01-mz-gradient-boosting.ipynb",
+  "notebook": "1-mz-gradient-boosting.ipynb",
   "seeds": [
     42,
     43,
