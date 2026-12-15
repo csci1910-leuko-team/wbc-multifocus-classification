@@ -84,7 +84,7 @@ The exhaustive search evaluated 120 three-plane combinations on validation and s
 
 ### Additional training runs
 
-The four new runs retain the original 25-epoch cosine scheduler but stop after 15 epochs. Other common training settings are as above. Exact UTC run dates were not supplied; no dates are inferred for these runs.
+The four new runs retain the original 25-epoch cosine scheduler but stop after 15 epochs. Other common training settings are as above. Run dates (UTC) are supplied by the experiment author.
 
 | Run date (UTC) | Author | Model / notebook | Configuration | Seed | Epoch budget | Best epoch / validation macro-F1 | Test accuracy | Test macro-F1 |
 |---|---|---|---|---:|---:|---|---:|---:|
@@ -104,9 +104,25 @@ Author: Rejuyan Hossain Shawon. Analysis dates (UTC): 2026-12-14 for both analys
 
 Seeds 42/43/44 have budgets 25/15/15. Selected epochs are 13/15/14 for DINOv2 and 16/15/15 for ResNet-34. The ResNet-34 seed-42 checkpoint is outside the shorter budget. These are mixed-budget descriptive results, not controlled equal-budget estimates.
 
-### External distribution-shift evaluation
+### External validation — Bodzas Czech WBC (distribution-shift evaluation)
 
 Author: Rejuyan Hossain Shawon. Run date (UTC): 2026-12-14. [Notebook 15](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) · [configuration](configs/rhs/rhs_dinov2_external_validation.json). Frozen pretrained single-focus DINOv2 seed 42, epoch 16 (notebook 09), evaluated on Bodzas Czech WBC without retraining. Original 18-class prediction space is retained; unmatched predictions count as incorrect. Extended mapping includes provisional blast and nucleated-RBC mappings. The two protocols overlap and are not independent seeds.
+
+**Objective and protocol.** Evaluate generalization to a separate microscopy dataset using the Park-trained checkpoint, without external training or fine-tuning. The strict protocol uses six directly matched classes; the extended protocol adds two provisionally mapped target classes. Dataset auditing verified all 16,027 expected images, with no missing images in the extracted class counts.
+
+| External source label | Park target label | Images | Protocol |
+|---|---|---:|---|
+| Neutrophile Segment | `seg_neutrophil` | 3,201 | Both |
+| Neutrophile Band | `band_neutrophil` | 99 | Both |
+| Basophile | `basophil` | 1,023 | Both |
+| Eosinophile | `eosinophil` | 1,017 | Both |
+| Lymphocyte | `lymphocyte` | 3,046 | Both |
+| Monocyte | `monocyte` | 2,040 | Both |
+| Lymphoblast | `blast` | 2,557 | Extended only (provisional) |
+| Myeloblast | `blast` | 2,534 | Extended only (provisional) |
+| Normoblast | `n_rbc` | 510 | Extended only (provisional) |
+
+**External test results** (fractions, except image counts and accepted/deferred counts):
 
 | Metric | Strict 6-class | Extended 8-class |
 |---|---:|---:|
@@ -124,3 +140,7 @@ Author: Rejuyan Hossain Shawon. Run date (UTC): 2026-12-14. [Notebook 15](../not
 | Accepted / deferred | 5,451 / 4,975 | 7,006 / 9,021 |
 
 Macro metrics use the shared target classes. The fixed 0.90 threshold uses raw softmax confidence; no external calibration fitting is performed. These single-checkpoint results do not establish clinical safety. They are distinct from the teammate's external evaluation and should not be pooled as independent seeds. Reproduction requires the original single-focus checkpoint and external data access.
+
+**Findings and responsible-AI implications.** The extended protocol has 10.20 percentage points lower accuracy than the strict protocol, but the cohorts and label mappings differ, so this is not an isolated causal effect of adding classes. At the fixed 0.90 confidence threshold, accepted accuracy rises to 87.16% and 77.69%, respectively, while coverage falls to 52.28% and 43.71%. The remaining images are deferred. This illustrates the accuracy–coverage tradeoff and the need for human review under distribution shift; high confidence alone does not establish clinical reliability. The original Park 18-class test accuracy (83.29%) is contextual only, not a matched-label estimate of the distribution-shift drop. A matched Park comparison and additional external checkpoints would be needed for stronger conclusions.
+
+**Saved evidence.** Notebook 15 exports the class mapping, external dataset manifest, external test metrics, per-class classification reports, confusion matrices, ROC curves, reliability and risk–coverage plots, selective prediction results, and evaluation configuration. These outputs support the external evaluation record; the original executed notebook remains the source of evidence. This evaluation is separate from the multi-focus three-seed summaries above.
