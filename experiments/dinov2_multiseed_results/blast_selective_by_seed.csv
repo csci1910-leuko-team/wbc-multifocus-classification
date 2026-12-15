@@ -1,0 +1,7 @@
+method,target_coverage,realized_coverage,accepted_blasts,deferred_blasts,accepted_missed_blasts,accepted_missed_blast_fraction,deferred_missed_blasts,seed
+Raw,0.8,0.738857,101,283,60,0.15625,126,42
+Calibrated,0.8,0.736943,103,281,56,0.145833,130,42
+Raw,0.8,0.740771,92,292,44,0.114583,131,43
+Calibrated,0.8,0.750615,119,265,47,0.122396,128,43
+Raw,0.8,0.725731,80,304,23,0.059896,127,44
+Calibrated,0.8,0.728466,97,287,27,0.070312,123,44
