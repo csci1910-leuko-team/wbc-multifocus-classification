@@ -2,7 +2,9 @@
 Five completed experiments by Mohammed Zaid and eight notebook experiments by Rejuyan Hossain Shawon. See [configurations](configs/) and [machine-readable results](results.csv).
 ## Evaluation protocol
 
-All current shared-split experiments use the Park multi-focus WBC dataset and the fixed `data_split.csv`: 18,041 training, 4,075 validation and 3,657 test cells, grouped by microscope slide. Gradient boosting uses the full validation set; CNNs subdivide validation into 2,178 development and 1,897 audit cells by slide. Development is used for epoch selection, calibration and threshold selection. Audit metrics are internal validation results, not final test results. The Czech external dataset is reserved for distribution-shift evaluation.
+All current shared-split experiments use the Park multi-focus WBC dataset and the fixed `data_split.csv`: 18,041 training, 4,075 validation and 3,657 test cells, grouped by microscope slide. Gradient boosting uses the full validation set. The four scratch 2D CNN experiments subdivide validation into 2,178 development and 1,897 audit cells by slide. Development is used for epoch selection, calibration and threshold selection. Audit metrics are internal validation results, not final test results. The Czech external dataset is reserved for distribution-shift evaluation.
+
+The final scratch-model comparison uses Larger CNN v1 as the simple neural baseline and Larger CNN v2 as its ten-focus counterpart. The Small CNN entries below document historical runs.
 
 ## Individual runs
 
@@ -51,10 +53,10 @@ Common training settings: 224 × 224 RGB planes, 18 classes, seed 42, 25 epochs,
 
 | Run date (UTC) | Author | Model / notebook | Configuration | Seed | Best epoch / validation macro-F1 | Test accuracy | Test macro-F1 | Notes |
 |---|---|---|---|---:|---|---:|---:|---|
-| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 scratch, focus 0](../notebooks/07-rhs-dinov2-single-scratch.ipynb) | [JSON](configs/rhs/rhs_dinov2_single_scratch.json) | 42 | 20 / 0.4043 | 0.6421 | 0.4703 | Random initialization |
-| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 scratch, 10 planes](../notebooks/08-rhs-dinov2-multi-scratch.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_scratch.json) | 42 | 21 / 0.4852 | 0.6973 | 0.5277 | 30-channel stacking |
+| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 scratch, focus 0](<../notebooks/(OLD) 07-rhs-dinov2-single-scratch.ipynb>) | [JSON](configs/rhs/rhs_dinov2_single_scratch.json) | 42 | 20 / 0.4043 | 0.6421 | 0.4703 | Random initialization |
+| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 scratch, 10 planes](<../notebooks/(OLD) 08-rhs-dinov2-multi-scratch.ipynb>) | [JSON](configs/rhs/rhs_dinov2_multi_scratch.json) | 42 | 21 / 0.4852 | 0.6973 | 0.5277 | 30-channel stacking |
 | 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 pretrained, focus 0](../notebooks/09-rhs-dinov2-single-pretrained.ipynb) | [JSON](configs/rhs/rhs_dinov2_single_pretrained.json) | 42 | 16 / 0.6913 | 0.8329 | 0.7149 | Full fine-tuning |
-| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 pretrained V1, 10 planes](../notebooks/10-rhs-dinov2-multi-pretrained-v1.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v1.json) | 42 | 19 / 0.6127 | 0.7944 | 0.6816 | Original 30-channel approach |
+| 2026-11-22 (estimated) | Rejuyan Hossain Shawon | [DINOv2 pretrained V1, 10 planes](<../notebooks/(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb>) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v1.json) | 42 | 19 / 0.6127 | 0.7944 | 0.6816 | Original 30-channel approach |
 | 2026-11-27 (estimated) | Rejuyan Hossain Shawon | [DINOv2 pretrained V2, 10 planes](../notebooks/11-rhs-dinov2-multi-pretrained-v2.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2.json) | 42 | 13 / 0.7462 | 0.8603 | 0.7507 | Shared RGB backbone; attention pooling |
 | 2026-11-29 (estimated) | Rejuyan Hossain Shawon | [ResNet-34 pretrained, focus 0](../notebooks/12-rhs-resnet34-single-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_single_focus.json) | 42 | 24 / 0.6081 | 0.8042 | 0.6936 | ImageNet-1K V1 |
 | 2026-11-29 (estimated) | Rejuyan Hossain Shawon | [ResNet-34 pretrained, 10 planes](../notebooks/13-rhs-resnet34-multi-focus.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus.json) | 42 | 16 / 0.6408 | 0.8195 | 0.7233 | Shared RGB backbone; attention pooling |

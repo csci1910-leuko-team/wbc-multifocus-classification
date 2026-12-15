@@ -1,6 +1,6 @@
 {
   "model": "rhs_dinov2_single_scratch",
-  "notebook": "07-rhs-dinov2-single-scratch.ipynb",
+  "notebook": "(OLD) 07-rhs-dinov2-single-scratch.ipynb",
   "author": "Rejuyan Hossain Shawon",
   "execution": "notebook_only",
   "seeds": [

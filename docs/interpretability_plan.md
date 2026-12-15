@@ -1,0 +1,22 @@
+# Interpretability plan
+
+## Provenance and scope
+
+The [project proposal](proposal.md#7-interpretability-plan) records the team's existing expectations about nucleus morphology, cytoplasm and background shortcuts. The proposal first appears in repository commit `198366e`. This standalone plan was assembled after the initial experiments. The hypotheses below refine those expectations for result interpretation and future checks. The report should use the proposal commit when citing the earlier record and give the actual commit for this file once committed.
+
+## Hypotheses and tests
+
+| Hypothesis | Method and evidence |
+|---|---|
+| Handcrafted color, shape and texture features carry distinct signals. Color features could also reflect stain or slide differences. | For the [gradient boosting baseline](../notebooks/01-mz-gradient-boosting.ipynb), inspect global SHAP importance and signed attributions for correct predictions and common errors. Compare within classes where there is enough support. Feature attribution alone cannot establish a stain shortcut when features are correlated. |
+| Nuclear shape and texture should contribute strongly to cell classification. Cytoplasm may help distinguish classes with similar nuclei, and the background should have a smaller effect. | For [Larger CNN v1](../notebooks/02-mz-larger-cnn-single-focus.ipynb) and [v2](../notebooks/03-mz-larger-cnn-multi-focus.ipynb), compare Grad-CAM enrichment and equal-area blur of nucleus, cytoplasm and background. Apply each spatial mask consistently across the ten planes in v2. Report attribution concentration and probability changes separately. |
+| If extra views preserve useful cellular structure, some v1 errors should be fixed by v2, particularly where parts of the cell are blurred in focus 0. | Use paired audit predictions for the same cells to count fixes and regressions by class. Examine blast and immature WBC confusions in both directions. Use development examples to illustrate potential visual mechanisms. |
+| Frozen 3D CNN features may encode morphology proxies and background color. Signal may vary with residual stage. | Use [R(2+1)D-18 linear probes](../notebooks/18-mz-r2plus1d18-linear-probes.ipynb) to predict median background RGB, nucleus-to-cell area ratio and nuclear circularity. Compare regularized linear probes across four stages with the training-mean and class-only baselines. Select ridge regularization on grouped training folds and score on held-out validation slides. Probe accuracy measures decodability. A controlled perturbation would be needed to test whether the classifier uses the signal. |
+
+## Evaluation, checks and reporting
+
+- Gradient boosting uses all 4,075 Park validation cells. Larger CNN checkpoint, calibration and threshold selection use 2,178 development cells. Its classification errors, per-class metrics and risk–coverage use 1,897 internal audit cells. The slide groups are disjoint. The Larger CNN Grad-CAM and occlusion analysis uses mask-quality-screened development examples from seed 42. Keep those explanations and the multi-seed audit summaries labeled with their own populations.
+- For Grad-CAM, compare trained maps with maps from randomized weights and compare blur of high-attribution pixels with equal-area random blur. Record the change in the original predicted class probability and label flips. Inspect masks visually and record how many passed in each group. Approximate masks and blur can affect the interpretation.
+- For the 3D CNN, fit probes only on the training split and evaluate them on the full-validation protocol, using the sampled cells with valid morphology measurements. The executed notebook uses the available checkpoints for seeds 42 and 43. Describe seed variability using sample standard deviation where measurements support it. The [optional spatial Grad-CAM and occlusion notebook](../notebooks/19-mz-r2plus1d18-validation-interpretability.ipynb) is a separate proposed analysis that requires all requested best checkpoints.
+- Report representative correct and incorrect cells, including low-F1 classes and blast versus immature WBC confusions. Consider shared morphology and sample support before interpreting an error pattern. For the external Bodzas data, inspect analogous errors only where labels map and the relevant model was evaluated.
+- Mohammed Zaid leads interpretation and error analysis. Syed contributes the external error breakdown. Compare results with the hypotheses and record inconclusive checks alongside supportive ones.

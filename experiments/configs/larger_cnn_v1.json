@@ -1,6 +1,6 @@
 {
   "model": "larger_cnn_v1",
-  "notebook": "04-mz-larger-cnn-single-focus.ipynb",
+  "notebook": "02-mz-larger-cnn-single-focus.ipynb",
   "seeds": [
     42,
     43,
