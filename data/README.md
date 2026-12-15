@@ -41,6 +41,33 @@ The original archive also includes a separate `validation/` directory with six b
 
 This independent dataset from the Czech Republic provides a different imaging source and is reserved for external evaluation, not training, model selection, or confidence calibration. Evaluate compatible single-image models using a predefined shared-label mapping (including merging myeloblast and lymphoblast labels into blast where appropriate). Report coverage, accepted error, and missed-blast fraction using thresholds fixed on the primary validation data. The external evaluation and final label mapping are pending at the checkpoint; the ten-plane model cannot be directly evaluated using single-plane images without changing its input protocol.
 
+### Completed external dataset evaluation — Rejuyan Hossain Shawon (@Rejuyan-Hossain-Shawon)
+
+The external evaluation described as pending above was subsequently completed for the pretrained single-focus DINOv2 checkpoint (seed 42, epoch 16). The run date is 2026-12-14 (UTC), as confirmed by the author. The original Park split and training labels were not changed.
+
+The [external evaluation notebook](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) retrieves the Bodzas files through Figshare collection 6612970, extracts the single-cell images and checks the extracted category counts against the expected counts. The following mapping is used:
+
+| Bodzas source category | Park model label | Images | Mapping |
+| --- | --- | ---: | --- |
+| Neutrophile Segment | `seg_neutrophil` | 3,201 | Direct |
+| Neutrophile Band | `band_neutrophil` | 99 | Direct |
+| Basophile | `basophil` | 1,023 | Direct |
+| Eosinophile | `eosinophil` | 1,017 | Direct |
+| Lymphocyte | `lymphocyte` | 3,046 | Direct |
+| Monocyte | `monocyte` | 2,040 | Direct |
+| Lymphoblast | `blast` | 2,557 | Provisional |
+| Myeloblast | `blast` | 2,534 | Provisional |
+| Normoblast | `n_rbc` | 510 | Provisional |
+| Total | | 16,027 | |
+
+- Strict six-class protocol: 10,426 images from the six directly matching categories.
+- Extended eight-class protocol: all 16,027 images, including the three provisional source-category mappings. The two blast categories share one model label.
+- Preprocessing: RGB conversion, resizing to 224 x 224, PNG extraction and ImageNet normalization (mean 0.485, 0.456, 0.406; standard deviation 0.229, 0.224, 0.225).
+- The original 18-class prediction space is retained; predictions outside the mapped classes count as errors. No external training or fine-tuning is performed. The author's selective evaluation uses a fixed raw confidence threshold of 0.90, distinct from the Park-validation-derived policy described above.
+- The notebook generates a download manifest, class mapping CSV and external dataset manifest, and asserts that extracted category counts match the expected counts. These are notebook-generated artifacts, not claims that raw external data or manifests are committed to this repository.
+
+See the [experiment log](../experiments/README.md), [results](../experiments/results.csv) and [evaluation configuration](../experiments/configs/rhs/rhs_dinov2_external_validation.json) for the evaluation evidence. The two protocols overlap and are not independent test replications. Provisional mappings are not clinically validated; the evaluation does not establish patient-level independence or clinical readiness. Raw images and model weights should not be committed to GitHub, and dataset redistribution remains subject to the source license verification noted above.
+
 ## Frozen CNN validation roles
 
 [validation_split.csv](validation_split.csv) contains the img_num, slide_num and role of each of the 4,075 validation cells in data_split.csv. Replaying the split code from each of the four executed CNN notebooks on the canonical cell table yielded identical ordered records. The original code grouped validation cells by integer slide number using GroupShuffleSplit (one split, test_size=0.5, random_state=2026). All four saved notebook outputs report the same counts and parent-split SHA-256 (d4bc6d64895d8678905e6d5d8b906cdd4faa5ce8ec1f82c6e0fa16cac57ca131). The original Drive role exports remain outstanding for a separate artifact comparison.
