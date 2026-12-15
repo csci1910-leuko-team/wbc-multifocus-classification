@@ -88,14 +88,14 @@ The four new runs retain the original 25-epoch cosine scheduler but stop after 1
 
 | Run date (UTC) | Author | Model / notebook | Configuration | Seed | Epoch budget | Best epoch / validation macro-F1 | Test accuracy | Test macro-F1 |
 |---|---|---|---|---:|---:|---|---:|---:|
-| Not recorded | Rejuyan Hossain Shawon | [DINOv2 V2](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seed43.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2_seed43.json) | 43 | 15 | 15 / 0.7316 | 0.8663 | 0.7532 |
-| Not recorded | Rejuyan Hossain Shawon | [DINOv2 V2](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seed44.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2_seed44.json) | 44 | 15 | 14 / 0.7450 | 0.8564 | 0.7488 |
-| Not recorded | Rejuyan Hossain Shawon | [ResNet-34 multi-focus](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus_seed43.json) | 43 | 15 | 15 / 0.6127 | 0.8075 | 0.7079 |
-| Not recorded | Rejuyan Hossain Shawon | [ResNet-34 multi-focus](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus_seed44.json) | 44 | 15 | 15 / 0.6273 | 0.8149 | 0.7228 |
+| 2026-12-14 | Rejuyan Hossain Shawon | [DINOv2 V2](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seed43.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2_seed43.json) | 43 | 15 | 15 / 0.7316 | 0.8663 | 0.7532 |
+| 2026-12-14 | Rejuyan Hossain Shawon | [DINOv2 V2](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seed44.ipynb) | [JSON](configs/rhs/rhs_dinov2_multi_pretrained_v2_seed44.json) | 44 | 15 | 14 / 0.7450 | 0.8564 | 0.7488 |
+| 2026-12-14 | Rejuyan Hossain Shawon | [ResNet-34 multi-focus](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus_seed43.json) | 43 | 15 | 15 / 0.6127 | 0.8075 | 0.7079 |
+| 2026-12-14 | Rejuyan Hossain Shawon | [ResNet-34 multi-focus](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) | [JSON](configs/rhs/rhs_resnet34_multi_focus_seed44.json) | 44 | 15 | 15 / 0.6273 | 0.8149 | 0.7228 |
 
 ### Three-seed test analysis
 
-Author: Rejuyan Hossain Shawon. Analysis dates not recorded. [DINOv2 analysis](../notebooks/16-rhs-dinov2-multiseed-analysis.ipynb) ([config](configs/rhs/rhs_dinov2_multiseed_analysis.json)); [ResNet-34 analysis](../notebooks/17-rhs-resnet34-multiseed-analysis.ipynb) ([config](configs/rhs/rhs_resnet34_multiseed_analysis.json)). These aggregate existing runs, not additional training seeds. Values are mean ± sample SD (percentage points), from the supplied `test_summary.csv` files, on 3,657 Park test cells.
+Author: Rejuyan Hossain Shawon. Analysis dates (UTC): 2026-12-14 for both analyses. [DINOv2 analysis](../notebooks/16-rhs-dinov2-multiseed-analysis.ipynb) ([config](configs/rhs/rhs_dinov2_multiseed_analysis.json)); [ResNet-34 analysis](../notebooks/17-rhs-resnet34-multiseed-analysis.ipynb) ([config](configs/rhs/rhs_resnet34_multiseed_analysis.json)). These aggregate existing runs, not additional training seeds. Values are mean ± sample SD (percentage points), from the supplied `test_summary.csv` files, on 3,657 Park test cells.
 
 | Model | Accuracy (%) | Macro-F1 (%) | Macro-precision (%) | Macro-recall (%) | Weighted-F1 (%) | Macro-AUROC (%) |
 |---|---:|---:|---:|---:|---:|---:|
@@ -106,7 +106,7 @@ Seeds 42/43/44 have budgets 25/15/15. Selected epochs are 13/15/14 for DINOv2 an
 
 ### External distribution-shift evaluation
 
-Author: Rejuyan Hossain Shawon. Run date not recorded. [Notebook 15](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) · [configuration](configs/rhs/rhs_dinov2_external_validation.json). Frozen pretrained single-focus DINOv2 seed 42, epoch 16 (notebook 09), evaluated on Bodzas Czech WBC without retraining. Original 18-class prediction space is retained; unmatched predictions count as incorrect. Extended mapping includes provisional blast and nucleated-RBC mappings. The two protocols overlap and are not independent seeds.
+Author: Rejuyan Hossain Shawon. Run date (UTC): 2026-12-14. [Notebook 15](../notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) · [configuration](configs/rhs/rhs_dinov2_external_validation.json). Frozen pretrained single-focus DINOv2 seed 42, epoch 16 (notebook 09), evaluated on Bodzas Czech WBC without retraining. Original 18-class prediction space is retained; unmatched predictions count as incorrect. Extended mapping includes provisional blast and nucleated-RBC mappings. The two protocols overlap and are not independent seeds.
 
 | Metric | Strict 6-class | Extended 8-class |
 |---|---:|---:|
