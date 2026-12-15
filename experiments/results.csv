@@ -1,13 +1,24 @@
 model,partition,cells,seed,policy,metric,value,sd,source
-gradient_boosting,validation,4075,42,,accuracy,0.49374233128834355,,1-mz-gradient-boosting.ipynb cell 8 output 0
-gradient_boosting,validation,4075,42,,macro_f1,0.23514904314448287,,1-mz-gradient-boosting.ipynb cell 8 output 0
-gradient_boosting,validation,4075,42,,iterations,26,,1-mz-gradient-boosting.ipynb cell 8 output 0
-gradient_boosting,validation,4075,43,,accuracy,0.48392638036809815,,1-mz-gradient-boosting.ipynb cell 8 output 0
-gradient_boosting,validation,4075,43,,macro_f1,0.22449026413987896,,1-mz-gradient-boosting.ipynb cell 8 output 0
-gradient_boosting,validation,4075,43,,iterations,19,,1-mz-gradient-boosting.ipynb cell 8 output 0
-gradient_boosting,validation,4075,44,,accuracy,0.49570552147239266,,1-mz-gradient-boosting.ipynb cell 8 output 0
-gradient_boosting,validation,4075,44,,macro_f1,0.23646702856135582,,1-mz-gradient-boosting.ipynb cell 8 output 0
-gradient_boosting,validation,4075,44,,iterations,21,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,42,,accuracy,0.5116215477167076,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,42,,macro_f1,0.28192288284242717,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,42,,iterations,26,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,43,,accuracy,0.49904293136450645,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,43,,macro_f1,0.2526506371876606,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,43,,iterations,19,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,44,,accuracy,0.5083401695378725,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,44,,macro_f1,0.27834471432863694,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,44,,iterations,21,,1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,test,3657,mean,,accuracy,0.5063348828730289,0.006524666910280991,1-mz-gradient-boosting.ipynb cell 10 output 0
+gradient_boosting,test,3657,mean,,macro_f1,0.27097274478624156,0.0159679536139968,1-mz-gradient-boosting.ipynb cell 10 output 0
+gradient_boosting,validation,4075,42,,accuracy,0.49374233128834355,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,validation,4075,42,,macro_f1,0.23514904314448287,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,validation,4075,42,,iterations,26,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,validation,4075,43,,accuracy,0.48392638036809815,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,validation,4075,43,,macro_f1,0.22449026413987896,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,validation,4075,43,,iterations,19,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,validation,4075,44,,accuracy,0.49570552147239266,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,validation,4075,44,,macro_f1,0.23646702856135582,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
+gradient_boosting,validation,4075,44,,iterations,21,,(OLD) 1-mz-gradient-boosting.ipynb cell 8 output 0
 small_cnn_v1,development,2178,42,,selected_epoch,11,,(OLD) 02-mz-small-cnn-v1.ipynb cell 6 output 0
 small_cnn_v1,development,2178,42,,macro_f1,0.255,,(OLD) 02-mz-small-cnn-v1.ipynb cell 6 output 0
 small_cnn_v1,audit,1897,42,,accuracy,unavailable,,(OLD) 02-mz-small-cnn-v1.ipynb cell 6 output 0

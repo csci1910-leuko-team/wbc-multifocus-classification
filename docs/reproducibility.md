@@ -18,7 +18,7 @@ python -m leuko.pipeline --model larger_cnn_v1
 python -m leuko.pipeline --model larger_cnn_v2 --reference-run "path/to/larger-v1-run"
 ~~~
 
-The two v2 comparisons require the corresponding complete v1 artifacts listed in [the inventory](../models/README.md). Full validation boosting metrics and CNN audit metrics must be reported separately. The final test split is reserved. SHAP and Grad-CAM are computed on validation and development cells respectively.
+The two v2 comparisons require the corresponding complete v1 artifacts listed in [the inventory](../models/README.md). The package commands above reproduce the original validation and audit workflow. Use the [final test notebook](../notebooks/1-mz-gradient-boosting.ipynb) for the held-out gradient boosting metrics and test SHAP plots. The numbered Larger CNN test notebooks generate held-out metrics and test Grad-CAM. The [original gradient boosting notebook](<../notebooks/(OLD) 1-mz-gradient-boosting.ipynb>) preserves its validation results.
 
 For a future finalized experiment, preserve the executed notebook and record its split, labels, seeds, input contract and artifacts. Add the config, model factory and pipeline dispatch together, then add shape, metric and saved-prediction checks before including results.
 

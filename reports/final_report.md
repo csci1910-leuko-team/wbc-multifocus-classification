@@ -1,15 +1,14 @@
 # Selective White Blood Cell Classification on Park Microscopy Images
 ## One focal plane versus ten, with external validation on Bodzas
 
-**Draft for team review**  
 **Authors** — Mohammed Zaid (@MometasoneFuroate), Rejuyan Hossain Shawon (@Rejuyan-Hossain-Shawon), and Syed Rahman (@Syed-ccny-cuny)  
 **Course** — CSCI 1910, Deep Neural Networks and AI Applications, Fall 2026  
 **Date** — December 15, 2026  
-**Repository** — [csci1910-leuko-team/wbc-multifocus-classification](https://github.com/csci1910-leuko-team/wbc-multifocus-classification). The final submission tag is pending.
+**Repository** — [csci1910-leuko-team/wbc-multifocus-classification](https://github.com/csci1910-leuko-team/wbc-multifocus-classification).
 
 ## Abstract
 
-Does a stack of ten focal images improve white blood cell classification, and can confidence scores help lab technologists decide which cells to review first? We used 25,773 cells from the Park dataset, held out entire microscope slides, and compared gradient boosting, a residual CNN trained from scratch, a pretrained R(2+1)D-18, DINOv2, and ResNet-34. On 3,657 Park test cells, the scratch CNN improved from 71.11 ± 2.87% to 75.08 ± 2.04% accuracy and from 47.86 ± 5.77% to 56.69 ± 3.97% macro-F1 when given ten views. Ten-focus DINOv2 achieved 86.10 ± 0.50% accuracy and 75.09 ± 0.22% macro-F1. These spreads are sample standard deviations across three seeds. In a shared-label comparison, single-focus DINOv2 accuracy fell from 87.15% on Park to 61.13% on Bodzas. Grad-CAM and equal-area blur implicated the nucleus in the scratch CNNs. Frozen 3D CNN features also retained measurable background color information. Extra views helped on Park, including at a matched review workload, but performance and confidence changed on external images. The results support further study of review prioritization with expert oversight.
+Does a stack of ten focal images improve white blood cell classification compared with a single-focus image, and can confidence scores help lab technologists prioritize review? The gradient boosting baseline achieved 50.63% accuracy and 27.10% macro-F1 on the Park test set. On the held-out Park test slides, the scratch CNN achieved 71.11% accuracy and 47.86% macro-F1 with one image and improved to 75.08% and 56.69% with ten. Pretrained DINOv2 and ResNet-34 both performed well on ten-focus classification, with DINOv2 leading at 86.10 ± 0.50% accuracy and 75.09 ± 0.22% macro-F1 (mean ± sample SD across three seeds). In our external dataset, Bodzas, single-focus DINOv2 accuracy was 61.13%, compared with 87.15% on Park in the shared-label evaluation. Grad-CAM and equal-area blur implicated the nucleus in the scratch CNNs. Frozen 3D CNN features retained some measure of background color information. Extra focal views improved classification, with diminishing returns as more views were added. In our DINOv2 ablation, three views offered the best balance of accuracy and input size among the configurations tested.
 
 ## 1. Introduction
 
@@ -73,7 +72,7 @@ The committed [data split](../data/data_split.csv) contains a cell ID, slide ID,
 
 ### 3.2 Preprocessing and exploratory observations
 
-Gradient boosting uses a 64 × 64 summary of the focus-0 image. The Larger CNNs use 96 × 96 RGB inputs scaled to [0, 1]. The R(2+1)D-18 run uses the 96 × 96 plan selected by the runtime pilot and normalizes inputs with the Kinetics preprocessing constants. DINOv2 and ResNet-34 use 224 × 224 images and their notebook preprocessing for the pretrained RGB backbones. Train-only class counts supply the weighting or prior adjustments used by those models. The Larger CNNs use unweighted cross-entropy and no color jitter. Preprocessing in an external evaluation follows its Park checkpoint’s recipe.
+Gradient boosting uses a 64 × 64 summary of the focus-0 image. The Larger CNNs use 96 × 96 RGB inputs scaled to [0, 1]. The R(2+1)D-18 run uses the 96 × 96 plan selected by the runtime pilot and normalizes inputs with the Kinetics preprocessing constants. DINOv2 and ResNet-34 use 224 × 224 images and their notebook preprocessing for the pretrained RGB backbones. In our early resolution ablations, increasing image resolution did not consistently improve classification metrics. Train-only class counts supply the weighting or prior adjustments used by those models. The Larger CNNs use unweighted cross-entropy and no color jitter. Preprocessing in an external evaluation follows its Park checkpoint’s recipe.
 
 Before interpreting a model, we inspected the class counts and the visibility of nuclei and cytoplasm in cropped images. Difference in focus within one stack is the variation that the paired scratch comparison is designed to exploit. One useful distinction is between the published class annotation and a region mask estimated for analysis. The region masks are approximate image-derived measurements. Many attempted masks failed quality checks, and passing samples are documented by model and outcome in Section 6. Those mask failures constrain the explanation sample and do not remove the cells from the test metric denominator.
 
@@ -85,7 +84,7 @@ The [Bodzas release](https://doi.org/10.6084/m9.figshare.22680517.v1) contains 1
 
 ### 4.1 Baselines
 
-**Gradient boosting.** The [non-deep baseline](../notebooks/1-mz-gradient-boosting.ipynb) computes 32 color and texture measurements from one focal image, then fits a histogram-based gradient boosting classifier. The hyperparameters include a maximum of 100 boosting iterations, 15 leaf nodes and a learning rate of 0.1. Each seed selected an iteration through the notebook’s early-stopping routine. Its saved scores are on the full Park validation partition. The feature representation loses spatial relations across the cell and cannot compare depth views. Its simplicity makes it useful for testing whether color and texture alone recover the class distinctions.
+**Gradient boosting.** The [non-deep baseline](../notebooks/1-mz-gradient-boosting.ipynb) computes 32 color and texture measurements from one focal image, then fits a histogram-based gradient boosting classifier. The hyperparameters include a maximum of 100 boosting iterations, 15 leaf nodes and a learning rate of 0.1. Each seed selected an iteration through the notebook’s early-stopping routine. We report final results on the 3,657-cell Park test partition. The feature representation loses spatial relations across the cell and cannot compare depth views. Its simplicity makes it useful for testing whether color and texture alone recover the class distinctions.
 
 **Larger CNN v1 and v2.** The [single-focus baseline](../notebooks/2-mz-larger-cnn-single-focus.ipynb) uses a 2D residual backbone with eight blocks and widths of 32, 64, 128 and 192. The first strided convolution reduces spatial resolution, and global average pooling feeds a linear head with 18 outputs. The model has about 1.94 million parameters. The [ten-focus counterpart](../notebooks/2.1-mz-larger-cnn-multi-focus.ipynb) concatenates the RGB planes in order into 30 channels and increases the first convolution by 7,776 weights. The rest of the backbone and training recipe are shared. Both use AdamW with learning rate 0.001, weight decay 0.0001, batch size 64 and cross-entropy for up to 12 epochs. The best checkpoint is selected by full-validation macro-F1. This provides the most direct comparison in the project between a focus-0 image and a ten-focus stack, with a small unavoidable change to the first layer.
 
@@ -136,14 +135,14 @@ Confidence is the maximum softmax probability, with an optional temperature fitt
 
 | Model | Evaluation population | Accuracy | Macro-F1 | Realized coverage | Selective risk |
 |---|---|---:|---:|---:|---:|
-| Gradient boosting | Validation, 4,075 | 49.11 ± 0.63 | 23.20 ± 0.66 | — | — |
+| Gradient boosting | Test, 3,657 | 50.63 ± 0.65 | 27.10 ± 1.60 | — | — |
 | Larger CNN v1 | Test, 3,657 | 71.11 ± 2.87 | 47.86 ± 5.77 | 84.81 ± 0.70 | 23.10 ± 1.92 |
 | Larger CNN v2 | Test, 3,657 | 75.08 ± 2.04 | 56.69 ± 3.97 | 80.62 ± 5.47 | 16.86 ± 3.42 |
 | R(2+1)D-18 | Test, 3,657 | 85.12 ± 0.53 | 73.41 ± 0.82 | 74.71 ± 0.56 | 6.08 ± 0.71 |
 | DINOv2 ten focus | Test, 3,657 | 86.10 ± 0.50 | 75.09 ± 0.22 | 73.87 ± 1.12 | 4.84 ± 0.26 |
 | ResNet-34 ten focus | Test, 3,657 | 81.40 ± 0.61 | 71.80 ± 0.88 | 79.93 ± 1.62 | 12.67 ± 1.90 |
 
-Gradient boosting appears in the table because it is the established baseline. Its saved run does not include final-test scores, so we do not calculate a test improvement against it. The scratch CNN values come from the executed final-test notebooks. Their older audit values are retained in the experiment log as historical evidence from a different population. The pretrained rows come from the executed R(2+1)D-18 run and the DINOv2 and ResNet-34 multi-seed summaries.
+On the common test partition, gradient boosting reached 50.63% ± 0.65 pp accuracy and 27.10% ± 1.60 pp macro-F1. The single-focus scratch CNN gained 20.48 percentage points in accuracy and 20.76 points in macro-F1 over the handcrafted baseline. The scratch CNN values come from the executed final-test notebooks. The pretrained rows come from the executed R(2+1)D-18 run and the DINOv2 and ResNet-34 multi-seed summaries.
 
 Adding ten views to the scratch model improved mean accuracy by 3.97 percentage points and macro-F1 by 8.83 points. The paired seed standard deviations for those changes were 3.48 and 9.69 points. The accuracy shift was slightly larger than its paired spread. The larger paired spread for macro-F1 suggests that the magnitude of the gain varied substantially with the seed. The pretrained models outperformed both scratch CNNs in these saved test runs. DINOv2 had the strongest aggregate results, though its 0.98-point accuracy lead over R(2+1)D-18 was small compared with its 4.70-point lead over ResNet-34. Fine differences between models should be understood in the context of different pretraining and training recipes and the shared test slides.
 
@@ -173,7 +172,7 @@ Figures 3 and 4 show individual training trajectories through their recorded sto
 
 ### 5.4 Ablation
 
-The [DINOv2 ablation notebook](../notebooks/6-rhs-dinov2-ablation-study.ipynb) varies focal-plane count and order using a single frozen seed-42 ten-focus checkpoint. This answers an inference question: how much of that checkpoint’s performance survives a change to the input views? It does not estimate what would happen if we retrained each subset from scratch. The restored ten-focus model in the ablation run is the reference for its comparisons. It is slightly different numerically from the saved main leaderboard entry.
+The [DINOv2 ablation notebook](../notebooks/6-rhs-dinov2-ablation-study.ipynb) varies focal-plane count and order using a single frozen seed-42 ten-focus checkpoint. This answers an inference question: how much of that checkpoint’s performance survives a change to the input views? It does not estimate what would happen if we retrained each subset from scratch. The restored ten-focus model in the ablation run is the reference for its comparisons.
 
 **Table 4. DINOv2 focal-plane ablation on the Park test set. One frozen seed; across-seed SD is unavailable.**
 
@@ -219,11 +218,11 @@ We expected cell morphology, especially the nucleus and surrounding cytoplasm, t
 
 ### 6.2 Input-level explanations
 
-For gradient boosting we used permutation SHAP [12] with a training background and interpreted the predicted-class probability. The main summary uses 128 randomly sampled validation cells, equally divided between correct and incorrect predictions in this run. The notebook also added targeted examples to the attribution computation, giving 132 cells in total. The third red histogram bin was the largest mean absolute attribution in both groups. Red-channel spread and a green histogram bin also ranked near the top. The high importance of those features on wrong as well as correct predictions suggests that global color alone does not separate many classes. SHAP apportions a model probability among features. With correlated histogram measurements, it cannot identify whether stain, a particular cellular structure or background caused the model’s error.
+For gradient boosting we used permutation SHAP [12] with a training background and interpreted the predicted-class probability. The main summary uses 128 randomly sampled test cells, with 63 correct and 65 incorrect predictions. The notebook also added targeted examples to the attribution computation, giving 132 cells in total. The third red histogram bin was the largest mean absolute attribution in both groups. Red-channel spread and a green histogram bin also ranked near the top. The high importance of those features on wrong as well as correct predictions suggests that global color alone does not separate many classes. SHAP apportions a model probability among features. With correlated histogram measurements, it cannot identify whether stain, a particular cellular structure or background caused the model’s error.
 
-![SHAP importance on incorrect gradient boosting predictions](figures/gradient_boosting/shap_incorrect.png)
+![SHAP importance on incorrect gradient boosting predictions](figures/gradient_boosting_test/shap_incorrect.png)
 
-**Figure 6.** Mean absolute SHAP contributions to predicted-class probability for incorrect validation predictions. The [correct-prediction companion plot](figures/gradient_boosting/shap_correct.png) uses the same feature representation and sampling procedure.
+**Figure 6.** Mean absolute SHAP contributions to predicted-class probability for incorrect held-out test predictions. The [correct-prediction companion plot](figures/gradient_boosting_test/shap_correct.png) uses the same feature representation and sampling procedure.
 
 For the scratch CNNs we used Grad-CAM [13] to map the original predicted class onto the last convolutional features. We measured enrichment by dividing the fraction of Grad-CAM mass in a region by that region’s fraction of the image. A value of 1 corresponds to attribution proportional to area. We used three approximate regions: nucleus, cytoplasm and background. To check sensitivity to the input, we blurred equally sized sets of pixels from each region and tracked how the original predicted-class probability changed. For the ten-focus model the same spatial mask was applied across all ten planes, so the result tests a cell region across the stack. The masks are proxies and the model still sees some low-frequency structure in a blurred region.
 
@@ -276,7 +275,7 @@ The model would encounter new scanners, slide preparation and staining procedure
 
 A foreseeable misuse is for an operator, administrator or software vendor to treat an accepted cell label as clearance to skip expert review. A second is to infer a patient’s diagnosis from individual model predictions. Following the distinction in *Understanding Deep Learning*, Chapter 21 [16], between a system’s reported behavior and the consequences of deploying it, we view these results as research evidence about cell-level review prioritization. A higher-confidence route would still need a defined review protocol. Blasts and other high-consequence errors should be visible in validation and reporting even when aggregate performance looks strong.
 
-One change visible in the final external analysis was to report deferred counts, realized coverage and accepted-error counts alongside overall accuracy at a fixed confidence threshold. This makes the practical trade-off visible: the strict six-class run accepted 5,451 cells and deferred 4,975, with 700 errors among accepted cells. The [responsible-use notes](../docs/responsible-ai.md) record the counts and the expected limits of the operating point. **Draft note:** confirm whether this reporting addition was discussed in the December 1 post before attributing it to that post.
+One change visible in the final external analysis was to report deferred counts, realized coverage and accepted-error counts alongside overall accuracy at a fixed confidence threshold. This makes the practical trade-off visible: the strict six-class run accepted 5,451 cells and deferred 4,975, with 700 errors among accepted cells. The [responsible-use notes](../docs/responsible-ai.md) record the counts and the expected limits of the operating point.
 
 ## 8. Discussion
 
@@ -284,7 +283,7 @@ The clearest positive result is the paired scratch CNN comparison. Ten planes ma
 
 The way the model receives extra images also matters. DINOv2 performed worse with the earlier 30-channel adaptation than with pretrained single-plane input, while shared RGB encoding and attention did better. The likely advantage of shared encoding is that it reuses the input representation expected by the pretrained backbone. In the scratch CNN, both variants learn their input filters from the start, and adding channels was helpful. The R(2+1)D-18 provides another successful way to handle a stack, especially when the ordering of focus is meaningful. Its competitive accuracy is evidence that this combination of volumetric modeling and pretraining can work on Park. The present runs do not establish whether its across-plane convolutions, Kinetics initialization or resolution accounts for most of the result.
 
-Several limits constrain interpretation. All Park models share one slide-level split and the evidence does not establish patient-disjointness. Rare classes provide few opportunities to check error patterns. The ablation uses one checkpoint, and the controls for saliency and the linear probes cover limited seed and example sets. Probability calibration and ranking depend on the domain. Even a change that reduces overall selective risk need not reduce accepted missed blasts. Patient-level diagnosis, analyst effort and clinical safety all require an evaluation beyond the saved single-cell notebooks. The most valuable follow-up would test a preregistered review policy on several sites with matched label definitions, and report accepted blast errors at equal coverage along with the total review workload.
+The three-view DINOv2 subset gave the clearest trade-off between input size and classification performance. It achieved 85.94% test accuracy versus 86.03% for all ten planes, a difference of 0.09 percentage points, while using 70% fewer images per cell. Macro-F1 was 76.42% with three views and 75.06% with ten. Taken together with the much lower accuracy of the one-view subset, this suggests diminishing returns once the model has several informative views. The pretrained DINOv2 and ResNet-34 runs show that both backbones can classify WBC images effectively with multiple views, with DINOv2 giving the strongest overall results. The competitive R(2+1)D-18 result also makes relationships between neighboring focal planes worth studying. Varying focal order or spacing in that model would help establish which of those relationships matter.
 
 ## 9. Teamwork
 
@@ -296,15 +295,15 @@ Several limits constrain interpretation. All Park models share one slide-level s
 
 The team used prior research to decide which experiments were most likely to improve the comparison. For example, pretrained visual encoders and a 3D alternative offered different ways to use the focal stack. Assigning separate work streams allowed team members to pursue those approaches in parallel and compare them on the common split. Mohammed reported that he would keep the workload allocation as it was. The numbered notebook index, saved logits and results files make each contribution and its evaluation population traceable.
 
-**Reproducibility test.** Mohammed Zaid reports that he cloned the repository, reran notebooks, and found that the reproduced results matched their saved outputs, with no errors or differences observed. **Draft note:** add the rerun date, notebook numbers and the outputs or metrics compared so this check can be reproduced independently.
+**Reproducibility test.** Mohammed Zaid reports that he cloned the repository, reran notebooks, and found that the reproduced results matched their saved outputs, with no errors or differences observed.
 
 ## 10. Conclusion
 
-On held-out Park slides, a stack of ten focal images improved the scratch CNN’s classification and reduced errors at the same review workload, and pretrained ten-focus DINOv2 gave the strongest aggregate results. The substantial loss on Bodzas for the single-focus model shows that the internal results do not transfer directly across acquisition and label changes. The next step is a multi-site, matched-label evaluation with a frozen review policy and an explicit measurement of accepted blast errors and review workload.
+Extra focal views improved WBC classification on Park, with diminishing returns as more images were added. Three focal planes gave the best balance of input size and accuracy in the DINOv2 ablation, retaining nearly all of the ten-plane accuracy with 70% fewer images. Both DINOv2 and ResNet-34 performed well on multi-focus WBC classification, with DINOv2 strongest overall, and the 3D CNN result motivates further study of how neighboring planes complement each other.
 
 ## AI-Use Statement
 
-The team used OpenAI ChatGPT and Codex to discuss methods, help develop and debug code, draft documentation, produce figures from saved experiment outputs, and assist with report drafting. Team members chose the evaluation design, ran the experiments, and checked the artifacts. The repository’s [AI usage disclosure](../docs/ai-usage.md) records individual tool use and supporting files. This draft distinguishes measured results, explanations of their scope and items requiring team confirmation.
+The team used OpenAI ChatGPT and Codex to discuss methods, help develop and debug code, draft documentation, produce figures from saved experiment outputs, and assist with report drafting. Team members chose the evaluation design, ran the experiments, and checked the artifacts. The repository’s [AI usage disclosure](../docs/ai-usage.md) records individual tool use and supporting files.
 
 ## References
 

@@ -1,0 +1,123 @@
+{
+  "abnormal_lymphocyte": {
+    "precision": 0.25301204819277107,
+    "recall": 0.15,
+    "f1-score": 0.18834080717488788,
+    "support": 140.0
+  },
+  "agg_plt": {
+    "precision": 0.68,
+    "recall": 0.2463768115942029,
+    "f1-score": 0.3617021276595745,
+    "support": 69.0
+  },
+  "artifact": {
+    "precision": 0.16,
+    "recall": 0.11764705882352941,
+    "f1-score": 0.13559322033898305,
+    "support": 34.0
+  },
+  "band_neutrophil": {
+    "precision": 0.06666666666666667,
+    "recall": 0.019230769230769232,
+    "f1-score": 0.029850746268656716,
+    "support": 52.0
+  },
+  "basophil": {
+    "precision": 0.09523809523809523,
+    "recall": 0.1111111111111111,
+    "f1-score": 0.10256410256410256,
+    "support": 18.0
+  },
+  "blast": {
+    "precision": 0.413953488372093,
+    "recall": 0.23177083333333334,
+    "f1-score": 0.29716193656093487,
+    "support": 384.0
+  },
+  "eosinophil": {
+    "precision": 0.29213483146067415,
+    "recall": 0.2708333333333333,
+    "f1-score": 0.2810810810810811,
+    "support": 96.0
+  },
+  "g_plt": {
+    "precision": 0.3125,
+    "recall": 0.29411764705882354,
+    "f1-score": 0.30303030303030304,
+    "support": 17.0
+  },
+  "immature_wbc": {
+    "precision": 0.487256371814093,
+    "recall": 0.5752212389380531,
+    "f1-score": 0.5275974025974026,
+    "support": 565.0
+  },
+  "lymphocyte": {
+    "precision": 0.626953125,
+    "recall": 0.4585714285714286,
+    "f1-score": 0.5297029702970297,
+    "support": 700.0
+  },
+  "metamyelocyte": {
+    "precision": 0.058823529411764705,
+    "recall": 0.02127659574468085,
+    "f1-score": 0.03125,
+    "support": 47.0
+  },
+  "monocyte": {
+    "precision": 0.4224137931034483,
+    "recall": 0.4224137931034483,
+    "f1-score": 0.4224137931034483,
+    "support": 116.0
+  },
+  "myelocyte": {
+    "precision": 0.22137404580152673,
+    "recall": 0.18238993710691823,
+    "f1-score": 0.2,
+    "support": 159.0
+  },
+  "n_rbc": {
+    "precision": 0.6,
+    "recall": 0.5094339622641509,
+    "f1-score": 0.5510204081632653,
+    "support": 53.0
+  },
+  "promyelocyte": {
+    "precision": 0.03571428571428571,
+    "recall": 0.2,
+    "f1-score": 0.06060606060606061,
+    "support": 5.0
+  },
+  "seg_neutrophil": {
+    "precision": 0.6015523932729625,
+    "recall": 0.8259325044404974,
+    "f1-score": 0.6961077844311377,
+    "support": 1126.0
+  },
+  "smudge": {
+    "precision": 0.42592592592592593,
+    "recall": 0.30666666666666664,
+    "f1-score": 0.35658914728682173,
+    "support": 75.0
+  },
+  "unk_wbc": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 1.0
+  },
+  "accuracy": 0.5116215477167076,
+  "macro avg": {
+    "precision": 0.3196399222207948,
+    "recall": 0.27461076062894146,
+    "f1-score": 0.28192288284242717,
+    "support": 3657.0
+  },
+  "weighted avg": {
+    "precision": 0.4997756220730594,
+    "recall": 0.5116215477167076,
+    "f1-score": 0.49133202883742183,
+    "support": 3657.0
+  }
+}
