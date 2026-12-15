@@ -31,3 +31,184 @@ reports/figures/larger_cnn_v2/development_gradcam_correct.png,03-mz-larger-cnn-m
 reports/figures/larger_cnn_v2/development_gradcam_incorrect.png,03-mz-larger-cnn-multi-focus.ipynb cell 10 output 5
 reports/figures/larger_cnn_v2/development_region_summary.png,03-mz-larger-cnn-multi-focus.ipynb cell 10 output 6
 reports/figures/larger_cnn_v2/paired_risk_coverage.png,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 1
+reports/figures/rhs/dinov2-single-scratch/reliability_diagram.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 14 output 4
+reports/figures/rhs/dinov2-single-scratch/confidence_distribution.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 14 output 5
+reports/figures/rhs/dinov2-single-scratch/risk_coverage_curve.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 17 output 0
+reports/figures/rhs/dinov2-single-scratch/blast_precision_recall.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 19 output 1
+reports/figures/rhs/dinov2-single-scratch/blast_roc_curve.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 19 output 2
+reports/figures/rhs/dinov2-single-scratch/blast_miss_vs_coverage.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 19 output 3
+reports/figures/rhs/dinov2-single-scratch/loss_curve.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 0
+reports/figures/rhs/dinov2-single-scratch/accuracy_curve.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 1
+reports/figures/rhs/dinov2-single-scratch/validation_macro_f1.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 2
+reports/figures/rhs/dinov2-single-scratch/confusion_matrix_raw.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 3
+reports/figures/rhs/dinov2-single-scratch/confusion_matrix_normalized.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 4
+reports/figures/rhs/dinov2-single-scratch/overall_classification_metrics.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 5
+reports/figures/rhs/dinov2-single-scratch/per_class_performance.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 6
+reports/figures/rhs/dinov2-single-scratch/multiclass_roc.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 7
+reports/figures/rhs/dinov2-single-scratch/multiclass_precision_recall.png,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 21 output 8
+reports/figures/rhs/dinov2-multi-scratch/reliability_diagram.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 14 output 4
+reports/figures/rhs/dinov2-multi-scratch/confidence_distribution.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 14 output 5
+reports/figures/rhs/dinov2-multi-scratch/risk_coverage_curve.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 16 output 0
+reports/figures/rhs/dinov2-multi-scratch/blast_precision_recall.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 18 output 1
+reports/figures/rhs/dinov2-multi-scratch/blast_roc_curve.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 18 output 2
+reports/figures/rhs/dinov2-multi-scratch/blast_miss_vs_coverage.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 18 output 3
+reports/figures/rhs/dinov2-multi-scratch/loss_curve.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 0
+reports/figures/rhs/dinov2-multi-scratch/accuracy_curve.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 1
+reports/figures/rhs/dinov2-multi-scratch/validation_macro_f1.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 2
+reports/figures/rhs/dinov2-multi-scratch/confusion_matrix_raw.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 3
+reports/figures/rhs/dinov2-multi-scratch/confusion_matrix_normalized.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 4
+reports/figures/rhs/dinov2-multi-scratch/overall_classification_metrics.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 5
+reports/figures/rhs/dinov2-multi-scratch/per_class_performance.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 6
+reports/figures/rhs/dinov2-multi-scratch/multiclass_roc.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 7
+reports/figures/rhs/dinov2-multi-scratch/multiclass_precision_recall.png,(OLD) 08-rhs-dinov2-multi-scratch.ipynb cell 20 output 8
+reports/figures/rhs/dinov2-single-pretrained/reliability_diagram.png,09-rhs-dinov2-single-pretrained.ipynb cell 14 output 4
+reports/figures/rhs/dinov2-single-pretrained/confidence_distribution.png,09-rhs-dinov2-single-pretrained.ipynb cell 14 output 5
+reports/figures/rhs/dinov2-single-pretrained/risk_coverage_curve.png,09-rhs-dinov2-single-pretrained.ipynb cell 16 output 0
+reports/figures/rhs/dinov2-single-pretrained/blast_precision_recall.png,09-rhs-dinov2-single-pretrained.ipynb cell 18 output 1
+reports/figures/rhs/dinov2-single-pretrained/blast_roc_curve.png,09-rhs-dinov2-single-pretrained.ipynb cell 18 output 2
+reports/figures/rhs/dinov2-single-pretrained/blast_miss_vs_coverage.png,09-rhs-dinov2-single-pretrained.ipynb cell 18 output 3
+reports/figures/rhs/dinov2-single-pretrained/loss_curve.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 0
+reports/figures/rhs/dinov2-single-pretrained/accuracy_curve.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 1
+reports/figures/rhs/dinov2-single-pretrained/validation_macro_f1.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 2
+reports/figures/rhs/dinov2-single-pretrained/confusion_matrix_raw.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 3
+reports/figures/rhs/dinov2-single-pretrained/confusion_matrix_normalized.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 4
+reports/figures/rhs/dinov2-single-pretrained/overall_classification_metrics.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 5
+reports/figures/rhs/dinov2-single-pretrained/per_class_performance.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 6
+reports/figures/rhs/dinov2-single-pretrained/multiclass_roc.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 7
+reports/figures/rhs/dinov2-single-pretrained/multiclass_precision_recall.png,09-rhs-dinov2-single-pretrained.ipynb cell 20 output 8
+reports/figures/rhs/dinov2-multi-pretrained-v1/reliability_diagram.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 14 output 4
+reports/figures/rhs/dinov2-multi-pretrained-v1/confidence_distribution.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 14 output 5
+reports/figures/rhs/dinov2-multi-pretrained-v1/risk_coverage_curve.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 16 output 0
+reports/figures/rhs/dinov2-multi-pretrained-v1/blast_precision_recall.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 18 output 1
+reports/figures/rhs/dinov2-multi-pretrained-v1/blast_roc_curve.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 18 output 2
+reports/figures/rhs/dinov2-multi-pretrained-v1/blast_miss_vs_coverage.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 18 output 3
+reports/figures/rhs/dinov2-multi-pretrained-v1/loss_curve.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 0
+reports/figures/rhs/dinov2-multi-pretrained-v1/accuracy_curve.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 1
+reports/figures/rhs/dinov2-multi-pretrained-v1/validation_macro_f1.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 2
+reports/figures/rhs/dinov2-multi-pretrained-v1/confusion_matrix_raw.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 3
+reports/figures/rhs/dinov2-multi-pretrained-v1/confusion_matrix_normalized.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 4
+reports/figures/rhs/dinov2-multi-pretrained-v1/overall_classification_metrics.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 5
+reports/figures/rhs/dinov2-multi-pretrained-v1/per_class_performance.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 6
+reports/figures/rhs/dinov2-multi-pretrained-v1/multiclass_roc.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 7
+reports/figures/rhs/dinov2-multi-pretrained-v1/multiclass_precision_recall.png,(OLD) 10-rhs-dinov2-multi-pretrained-v1.ipynb cell 20 output 8
+reports/figures/rhs/dinov2-multi-pretrained-v2/reliability_diagram.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 14 output 4
+reports/figures/rhs/dinov2-multi-pretrained-v2/confidence_distribution.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 14 output 5
+reports/figures/rhs/dinov2-multi-pretrained-v2/risk_coverage_curve.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 16 output 0
+reports/figures/rhs/dinov2-multi-pretrained-v2/blast_precision_recall.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 18 output 1
+reports/figures/rhs/dinov2-multi-pretrained-v2/blast_roc_curve.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 18 output 2
+reports/figures/rhs/dinov2-multi-pretrained-v2/blast_miss_vs_coverage.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 18 output 3
+reports/figures/rhs/dinov2-multi-pretrained-v2/loss_curve.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 0
+reports/figures/rhs/dinov2-multi-pretrained-v2/accuracy_curve.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 1
+reports/figures/rhs/dinov2-multi-pretrained-v2/validation_macro_f1.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 2
+reports/figures/rhs/dinov2-multi-pretrained-v2/confusion_matrix_raw.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 3
+reports/figures/rhs/dinov2-multi-pretrained-v2/confusion_matrix_normalized.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 4
+reports/figures/rhs/dinov2-multi-pretrained-v2/overall_classification_metrics.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 5
+reports/figures/rhs/dinov2-multi-pretrained-v2/per_class_performance.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 6
+reports/figures/rhs/dinov2-multi-pretrained-v2/multiclass_roc.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 7
+reports/figures/rhs/dinov2-multi-pretrained-v2/multiclass_precision_recall.png,11-rhs-dinov2-multi-pretrained-v2.ipynb cell 20 output 8
+reports/figures/rhs/resnet34-single-focus/reliability_diagram.png,12-rhs-resnet34-single-focus.ipynb cell 14 output 4
+reports/figures/rhs/resnet34-single-focus/confidence_distribution.png,12-rhs-resnet34-single-focus.ipynb cell 14 output 5
+reports/figures/rhs/resnet34-single-focus/risk_coverage_curve.png,12-rhs-resnet34-single-focus.ipynb cell 16 output 0
+reports/figures/rhs/resnet34-single-focus/blast_precision_recall.png,12-rhs-resnet34-single-focus.ipynb cell 18 output 1
+reports/figures/rhs/resnet34-single-focus/blast_roc_curve.png,12-rhs-resnet34-single-focus.ipynb cell 18 output 2
+reports/figures/rhs/resnet34-single-focus/blast_miss_vs_coverage.png,12-rhs-resnet34-single-focus.ipynb cell 18 output 3
+reports/figures/rhs/resnet34-single-focus/loss_curve.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 0
+reports/figures/rhs/resnet34-single-focus/accuracy_curve.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 1
+reports/figures/rhs/resnet34-single-focus/validation_macro_f1.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 2
+reports/figures/rhs/resnet34-single-focus/confusion_matrix_raw.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 3
+reports/figures/rhs/resnet34-single-focus/confusion_matrix_normalized.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 4
+reports/figures/rhs/resnet34-single-focus/overall_classification_metrics.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 5
+reports/figures/rhs/resnet34-single-focus/per_class_performance.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 6
+reports/figures/rhs/resnet34-single-focus/multiclass_roc.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 7
+reports/figures/rhs/resnet34-single-focus/multiclass_precision_recall.png,12-rhs-resnet34-single-focus.ipynb cell 20 output 8
+reports/figures/rhs/resnet34-multi-focus/reliability_diagram.png,13-rhs-resnet34-multi-focus.ipynb cell 14 output 4
+reports/figures/rhs/resnet34-multi-focus/confidence_distribution.png,13-rhs-resnet34-multi-focus.ipynb cell 14 output 5
+reports/figures/rhs/resnet34-multi-focus/risk_coverage_curve.png,13-rhs-resnet34-multi-focus.ipynb cell 16 output 0
+reports/figures/rhs/resnet34-multi-focus/blast_precision_recall.png,13-rhs-resnet34-multi-focus.ipynb cell 18 output 1
+reports/figures/rhs/resnet34-multi-focus/blast_roc_curve.png,13-rhs-resnet34-multi-focus.ipynb cell 18 output 2
+reports/figures/rhs/resnet34-multi-focus/blast_miss_vs_coverage.png,13-rhs-resnet34-multi-focus.ipynb cell 18 output 3
+reports/figures/rhs/resnet34-multi-focus/loss_curve.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 0
+reports/figures/rhs/resnet34-multi-focus/accuracy_curve.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 1
+reports/figures/rhs/resnet34-multi-focus/validation_macro_f1.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 2
+reports/figures/rhs/resnet34-multi-focus/confusion_matrix_raw.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 3
+reports/figures/rhs/resnet34-multi-focus/confusion_matrix_normalized.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 4
+reports/figures/rhs/resnet34-multi-focus/overall_classification_metrics.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 5
+reports/figures/rhs/resnet34-multi-focus/per_class_performance.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 6
+reports/figures/rhs/resnet34-multi-focus/multiclass_roc.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 7
+reports/figures/rhs/resnet34-multi-focus/multiclass_precision_recall.png,13-rhs-resnet34-multi-focus.ipynb cell 20 output 8
+reports/figures/rhs/dinov2-ablation-study/val_removal_drops.png,14-rhs-dinov2-ablation-study.ipynb cell 24 output 0
+reports/figures/rhs/dinov2-ablation-study/val_removal_absolute.png,14-rhs-dinov2-ablation-study.ipynb cell 24 output 1
+reports/figures/rhs/dinov2-ablation-study/test_removal_drops.png,14-rhs-dinov2-ablation-study.ipynb cell 24 output 2
+reports/figures/rhs/dinov2-ablation-study/test_removal_absolute.png,14-rhs-dinov2-ablation-study.ipynb cell 24 output 3
+reports/figures/rhs/dinov2-ablation-study/val_count_accuracy.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 0
+reports/figures/rhs/dinov2-ablation-study/val_count_macro_f1.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 1
+reports/figures/rhs/dinov2-ablation-study/val_count_macro_precision.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 2
+reports/figures/rhs/dinov2-ablation-study/val_count_macro_recall.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 3
+reports/figures/rhs/dinov2-ablation-study/val_count_macro_auroc.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 4
+reports/figures/rhs/dinov2-ablation-study/val_count_comparison.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 5
+reports/figures/rhs/dinov2-ablation-study/test_count_accuracy.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 6
+reports/figures/rhs/dinov2-ablation-study/test_count_macro_f1.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 7
+reports/figures/rhs/dinov2-ablation-study/test_count_macro_precision.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 8
+reports/figures/rhs/dinov2-ablation-study/test_count_macro_recall.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 9
+reports/figures/rhs/dinov2-ablation-study/test_count_macro_auroc.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 10
+reports/figures/rhs/dinov2-ablation-study/test_count_comparison.png,14-rhs-dinov2-ablation-study.ipynb cell 30 output 11
+reports/figures/rhs/dinov2-ablation-study/val_top_1_confusion.png,14-rhs-dinov2-ablation-study.ipynb cell 32 output 0
+reports/figures/rhs/dinov2-ablation-study/val_top_3_confusion.png,14-rhs-dinov2-ablation-study.ipynb cell 32 output 1
+reports/figures/rhs/dinov2-ablation-study/val_top_5_confusion.png,14-rhs-dinov2-ablation-study.ipynb cell 32 output 2
+reports/figures/rhs/dinov2-ablation-study/val_top_10_confusion.png,14-rhs-dinov2-ablation-study.ipynb cell 32 output 3
+reports/figures/rhs/dinov2-ablation-study/test_top_1_confusion.png,14-rhs-dinov2-ablation-study.ipynb cell 32 output 4
+reports/figures/rhs/dinov2-ablation-study/test_top_3_confusion.png,14-rhs-dinov2-ablation-study.ipynb cell 32 output 5
+reports/figures/rhs/dinov2-ablation-study/test_top_5_confusion.png,14-rhs-dinov2-ablation-study.ipynb cell 32 output 6
+reports/figures/rhs/dinov2-ablation-study/test_top_10_confusion.png,14-rhs-dinov2-ablation-study.ipynb cell 32 output 7
+reports/figures/rhs/dinov2-ablation-study/top15_combinations.png,14-rhs-dinov2-ablation-study.ipynb cell 46 output 0
+reports/figures/rhs/dinov2-ablation-study/combination_distribution.png,14-rhs-dinov2-ablation-study.ipynb cell 46 output 1
+reports/figures/rhs/dinov2-ablation-study/final_test_comparison.png,14-rhs-dinov2-ablation-study.ipynb cell 46 output 2
+reports/figures/rhs/dinov2-ablation-study/all_metrics_comparison.png,14-rhs-dinov2-ablation-study.ipynb cell 46 output 3
+reports/figures/rhs/dinov2-external-validation/Extended_8_Class_confusion_matrix.png,15-rhs-dinov2-external-validation-6class-8class.ipynb cell 23 output 1
+reports/figures/rhs/dinov2-external-validation/Extended_8_Class_reliability.png,15-rhs-dinov2-external-validation-6class-8class.ipynb cell 27 output 1
+reports/figures/rhs/dinov2-external-validation/Extended_8_Class_roc_curve.png,15-rhs-dinov2-external-validation-6class-8class.ipynb cell 25 output 1
+reports/figures/rhs/dinov2-external-validation/Strict_6_Class_confusion_matrix.png,15-rhs-dinov2-external-validation-6class-8class.ipynb cell 23 output 0
+reports/figures/rhs/dinov2-external-validation/Strict_6_Class_reliability.png,15-rhs-dinov2-external-validation-6class-8class.ipynb cell 27 output 0
+reports/figures/rhs/dinov2-external-validation/Strict_6_Class_roc_curve.png,15-rhs-dinov2-external-validation-6class-8class.ipynb cell 25 output 0
+reports/figures/rhs/dinov2-external-validation/external_risk_coverage.png,15-rhs-dinov2-external-validation-6class-8class.ipynb cell 29 output 0
+reports/figures/rhs/dinov2-external-validation/external_sample_images.png,15-rhs-dinov2-external-validation-6class-8class.ipynb cell 13 output 0
+reports/figures/rhs/dinov2-multiseed-analysis/accuracy_curves.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:accuracy_curves.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/accuracy_curves.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:accuracy_curves.png
+reports/figures/rhs/dinov2-multiseed-analysis/blast_comparison.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:blast_comparison.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/blast_comparison.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:blast_comparison.png
+reports/figures/rhs/dinov2-multiseed-analysis/blast_selective_comparison.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:blast_selective_comparison.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/blast_selective_comparison.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:blast_selective_comparison.png
+reports/figures/rhs/dinov2-multiseed-analysis/calibration_comparison.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:calibration_comparison.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/calibration_comparison.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:calibration_comparison.png
+reports/figures/rhs/dinov2-multiseed-analysis/error_detection_comparison.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:error_detection_comparison.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/error_detection_comparison.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:error_detection_comparison.png
+reports/figures/rhs/dinov2-multiseed-analysis/loss_curves.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:loss_curves.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/loss_curves.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:loss_curves.png
+reports/figures/rhs/dinov2-multiseed-analysis/macro_f1_curves.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:macro_f1_curves.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/macro_f1_curves.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:macro_f1_curves.png
+reports/figures/rhs/dinov2-multiseed-analysis/selective_comparison.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:selective_comparison.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/selective_comparison.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:selective_comparison.png
+reports/figures/rhs/dinov2-multiseed-analysis/test_by_seed.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:test_by_seed.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/test_by_seed.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:test_by_seed.png
+reports/figures/rhs/dinov2-multiseed-analysis/test_mean_sd.pdf,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:test_mean_sd.pdf
+reports/figures/rhs/dinov2-multiseed-analysis/test_mean_sd.png,16-rhs-dinov2-multiseed-analysis.ipynb; original export dinov2_multiseed_results(1).zip:test_mean_sd.png
+reports/figures/rhs/resnet34-multiseed-analysis/accuracy_curves.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:accuracy_curves.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/accuracy_curves.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:accuracy_curves.png
+reports/figures/rhs/resnet34-multiseed-analysis/blast_comparison.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:blast_comparison.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/blast_comparison.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:blast_comparison.png
+reports/figures/rhs/resnet34-multiseed-analysis/blast_selective_comparison.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:blast_selective_comparison.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/blast_selective_comparison.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:blast_selective_comparison.png
+reports/figures/rhs/resnet34-multiseed-analysis/calibration_comparison.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:calibration_comparison.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/calibration_comparison.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:calibration_comparison.png
+reports/figures/rhs/resnet34-multiseed-analysis/error_detection_comparison.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:error_detection_comparison.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/error_detection_comparison.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:error_detection_comparison.png
+reports/figures/rhs/resnet34-multiseed-analysis/loss_curves.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:loss_curves.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/loss_curves.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:loss_curves.png
+reports/figures/rhs/resnet34-multiseed-analysis/macro_f1_curves.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:macro_f1_curves.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/macro_f1_curves.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:macro_f1_curves.png
+reports/figures/rhs/resnet34-multiseed-analysis/selective_comparison.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:selective_comparison.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/selective_comparison.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:selective_comparison.png
+reports/figures/rhs/resnet34-multiseed-analysis/test_by_seed.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:test_by_seed.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/test_by_seed.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:test_by_seed.png
+reports/figures/rhs/resnet34-multiseed-analysis/test_mean_sd.pdf,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:test_mean_sd.pdf
+reports/figures/rhs/resnet34-multiseed-analysis/test_mean_sd.png,17-rhs-resnet34-multiseed-analysis.ipynb; original export resnet34_multiseed_results(1).zip:test_mean_sd.png
