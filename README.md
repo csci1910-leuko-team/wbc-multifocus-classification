@@ -25,15 +25,26 @@ Download data/data_split.csv.
 Upload both files to Google Drive.
 Open the notebooks in Google Colab and connect to Google Drive.
 Run all cells using Runtime → Run all and save the results.
-Run the completed notebooks in order:
 
-1. [01-mz-gradient-boosting](notebooks/01-mz-gradient-boosting.ipynb)
-2. [02-mz-small-cnn-v1](notebooks/02-mz-small-cnn-v1.ipynb)
-3. [03-mz-small-cnn-v2](notebooks/03-mz-small-cnn-v2.ipynb)
-4. [04-mz-larger-cnn-single-focus](notebooks/04-mz-larger-cnn-single-focus.ipynb)
-5. [05-mz-larger-cnn-multi-focus](notebooks/05-mz-larger-cnn-multi-focus.ipynb)
+### Final notebook entry points
 
-Each v2 comparison uses its matching v1 run directory. Package commands and environment notes are in [reproducibility](docs/reproducibility.md). See [methodology](docs/methodology.md), [recorded metrics](experiments/results.csv), [figures](reports/figures/index.csv) and [responsible AI](docs/responsible-ai.md).
+Use the notebooks for the model or analysis you want to reproduce. The earlier baseline and CNN notebooks use Colab. The executed DINOv2 and ResNet originals include Kaggle inputs or notebook-specific setup cells. Follow the linked notebook's setup and use the saved split.
+
+| Stage | Notebook |
+|---|---|
+| Non-deep baseline and SHAP | [Gradient boosting](notebooks/01-mz-gradient-boosting.ipynb) |
+| Simple neural baseline | [Larger CNN v1, single focus](notebooks/02-mz-larger-cnn-single-focus.ipynb) and [Colab reproduction](notebooks/02.1-mz-larger-cnn-single-focus-colab.ipynb) |
+| Scratch CNN comparison | [Larger CNN v2, ten focus](notebooks/03-mz-larger-cnn-multi-focus.ipynb) and [Colab reproduction](notebooks/03.1-mz-larger-cnn-multi-focus-colab.ipynb) |
+| Pretrained 3D CNN | [R(2+1)D-18](notebooks/06-sr-mz-r2plus1d18-multi-focus.ipynb) |
+| Interpretability | Larger CNN notebooks above include Grad-CAM and occlusion. For R(2+1)D-18, see the [executed linear probes](notebooks/18-mz-r2plus1d18-linear-probes.ipynb) and [optional Grad-CAM and occlusion notebook](notebooks/19-mz-r2plus1d18-validation-interpretability.ipynb). The optional notebook needs all requested best checkpoints. |
+| Pretrained transformers | [DINOv2 single focus](notebooks/09-rhs-dinov2-single-pretrained.ipynb), [ten focus, seed 42](notebooks/11-rhs-dinov2-multi-pretrained-v2.ipynb), and [ten focus, seed 43](notebooks/11-rhs-dinov2-multi-pretrained-v2-seed43.ipynb) |
+| Pretrained 2D CNNs | [ResNet-34 single focus](notebooks/12-rhs-resnet34-single-focus.ipynb), [ten focus, seed 42](notebooks/13-rhs-resnet34-multi-focus.ipynb), [ten focus, seeds 43 and 44](notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb), and [three-seed analysis](notebooks/17-rhs-resnet34-multiseed-analysis.ipynb) |
+| Ablation | [DINOv2 focal-plane ablations](notebooks/14-rhs-dinov2-ablation-study.ipynb) |
+| External validation | [Bodzas zero-shot evaluation](notebooks/16-sr-dinov2-bodzas-external.ipynb) and [six- and eight-class sensitivity analysis](notebooks/15-rhs-dinov2-external-validation-6class-8class.ipynb) |
+
+The [DINOv2 continuation notebook](notebooks/11-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb) is a training entry point for the remaining runs. The executed notebooks in the table supply the saved results currently in Git. Files beginning with (OLD) are historical experiments kept for provenance.
+
+Each v2 comparison uses its matching v1 run directory. Package commands and environment notes are in [reproducibility](docs/reproducibility.md). See [methodology](docs/methodology.md), [recorded metrics](experiments/results.csv), [figures](reports/figures/index.csv), [responsible AI](docs/responsible-ai.md), the [interpretability plan](docs/interpretability_plan.md) and the [AI usage log](docs/ai-usage.md).
 
 ## Project Organization
 

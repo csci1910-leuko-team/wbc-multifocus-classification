@@ -1,0 +1,19 @@
+# AI usage log
+
+OpenAI ChatGPT and Codex assisted Mohammed Zaid with this project. The table records the known uses for his work and the shared repository.
+
+| Tool | Used for | What the team chose, changed or checked |
+|---|---|---|
+| ChatGPT | Discussing selective classification, focal-plane comparisons, candidate backbones and interpretability methods. | The team used the shared slide split, chose confidence thresholding and risk–coverage analysis, and selected SHAP, Grad-CAM with occlusion, and frozen-feature linear probes for different questions. |
+| Codex | Drafting and revising Colab notebook code for gradient boosting, the scratch CNNs, the R(2+1)D-18 pipeline and linear probes. Also assisted with checkpoint recovery, multi-seed training wrappers and local reproducibility checks. | Team members executed the training and analysis notebooks in Colab, supplied the resulting artifacts and decided which runs to include. The original Larger CNN runs remain available with their outputs. |
+| Codex | Regenerating plots from saved experimental artifacts, preparing draft slides and assisting with text for the proposal and repository documentation. | The team chose which plots and models to present and edited the proposal. Error bars use the sample standard deviation across the available, comparable seeds. The saved experiment outputs supply the values shown in the plots. |
+| Codex | Drafting the notebook index, the interpretability plan and this log, and adding the configuration and plotting-only export to the Larger CNN reproduction notebooks. | The original model code, data assignments and evaluation populations were carried into the reproduction notebooks. The assisted additions are identified in the notebook code and described in this log. |
+
+## Code and artifact references
+
+- [Gradient boosting and SHAP](../notebooks/01-mz-gradient-boosting.ipynb)
+- [Larger CNN v1 Colab reproduction](../notebooks/02.1-mz-larger-cnn-single-focus-colab.ipynb) and [Larger CNN v2 Colab reproduction](../notebooks/03.1-mz-larger-cnn-multi-focus-colab.ipynb)
+- [R(2+1)D-18 training](../notebooks/06-sr-mz-r2plus1d18-multi-focus.ipynb), [linear probes](../notebooks/18-mz-r2plus1d18-linear-probes.ipynb) and [optional spatial interpretability](../notebooks/19-mz-r2plus1d18-validation-interpretability.ipynb)
+- [DINOv2 continuation](../notebooks/11-rhs-dinov2-multi-pretrained-v2-seeds43-44.ipynb) and [ResNet-34 continuation](../notebooks/13-rhs-resnet34-multi-focus-seeds43-44.ipynb) wrap existing teammate architectures and training protocols.
+
+Additional AI use in teammate-authored notebooks should be recorded by the contributors who can verify it. The team is responsible for reviewing assisted code, checking its results and citing the papers, data and pretrained weights used in the project.

@@ -1,6 +1,6 @@
 {
   "model": "small_cnn_v1",
-  "notebook": "02-mz-small-cnn-v1.ipynb",
+  "notebook": "(OLD) 02-mz-small-cnn-v1.ipynb",
   "seeds": [
     42,
     43,
