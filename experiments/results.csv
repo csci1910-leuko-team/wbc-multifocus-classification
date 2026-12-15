@@ -60,76 +60,76 @@ small_cnn_v2,audit,1897,mean,raw,accepted_error,0.2688,0.0944,(OLD) 03-mz-small-
 small_cnn_v2,audit,1897,mean,temperature_scaled,accepted_error,0.2687,0.1005,(OLD) 03-mz-small-cnn-v2.ipynb cell 8 output 0
 small_cnn_v2,audit,1897,mean,raw,accepted_missed_blast_fraction,0.4962,0.3298,(OLD) 03-mz-small-cnn-v2.ipynb cell 8 output 0
 small_cnn_v2,audit,1897,mean,temperature_scaled,accepted_missed_blast_fraction,0.4812,0.3456,(OLD) 03-mz-small-cnn-v2.ipynb cell 8 output 0
-larger_cnn_v1,development,2178,42,,selected_epoch,11,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,development,2178,42,,macro_f1,0.434,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,42,,accuracy,unavailable,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,42,,macro_f1,unavailable,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,development,2178,43,,selected_epoch,11,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,development,2178,43,,macro_f1,0.522,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,43,,accuracy,unavailable,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,43,,macro_f1,unavailable,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,development,2178,44,,selected_epoch,7,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,development,2178,44,,macro_f1,0.477,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,44,,accuracy,unavailable,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,44,,macro_f1,unavailable,,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,raw,accuracy,0.7528,0.0125,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,temperature_scaled,accuracy,0.7528,0.0125,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,raw,macro_f1,0.4623,0.0451,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,temperature_scaled,macro_f1,0.4623,0.0451,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,raw,nll,0.7922,0.0148,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,temperature_scaled,nll,0.7503,0.0578,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,raw,ece,0.0733,0.0433,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,temperature_scaled,ece,0.0579,0.0361,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,raw,coverage,0.8445,0.0239,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,temperature_scaled,coverage,0.8378,0.0204,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,raw,accepted_error,0.1716,0.0180,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,temperature_scaled,accepted_error,0.1699,0.0201,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,raw,accepted_missed_blast_fraction,0.6165,0.3516,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v1,audit,1897,mean,temperature_scaled,accepted_missed_blast_fraction,0.5890,0.4011,02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
-larger_cnn_v2,development,2178,42,,selected_epoch,12,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,development,2178,42,,macro_f1,0.619,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,42,,accuracy,unavailable,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,42,,macro_f1,unavailable,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,development,2178,43,,selected_epoch,12,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,development,2178,43,,macro_f1,0.485,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,43,,accuracy,unavailable,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,43,,macro_f1,unavailable,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,development,2178,44,,selected_epoch,12,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,development,2178,44,,macro_f1,0.544,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,44,,accuracy,unavailable,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,44,,macro_f1,unavailable,,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,raw,accuracy,0.7890,0.0274,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,temperature_scaled,accuracy,0.7890,0.0274,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,raw,macro_f1,0.5298,0.0479,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,temperature_scaled,macro_f1,0.5298,0.0479,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,raw,nll,0.7249,0.1339,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,temperature_scaled,nll,0.6364,0.1166,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,raw,ece,0.0834,0.0102,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,temperature_scaled,ece,0.0310,0.0114,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,raw,coverage,0.8252,0.0355,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,temperature_scaled,coverage,0.8238,0.0360,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,raw,accepted_error,0.1213,0.0309,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,temperature_scaled,accepted_error,0.1188,0.0290,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,raw,accepted_missed_blast_fraction,0.2155,0.1337,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,mean,temperature_scaled,accepted_missed_blast_fraction,0.1855,0.1139,03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
-larger_cnn_v2,audit,1897,42,temperature_scaled,v1_matched_coverage,0.8002108592514496,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,42,temperature_scaled,v1_matched_error,0.1310935441370224,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,42,temperature_scaled,v1_blast_average_precision,0.7072353369299842,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,42,temperature_scaled,v2_matched_coverage,0.8002108592514496,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,42,temperature_scaled,v2_matched_error,0.07839262187088274,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,42,temperature_scaled,v2_blast_average_precision,0.8604413762728059,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,43,temperature_scaled,v1_matched_coverage,0.8002108592514496,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,43,temperature_scaled,v1_matched_error,0.18247694334650857,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,43,temperature_scaled,v1_blast_average_precision,0.5535087608747029,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,43,temperature_scaled,v2_matched_coverage,0.8002108592514496,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,43,temperature_scaled,v2_matched_error,0.116600790513834,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,43,temperature_scaled,v2_blast_average_precision,0.8381160245435942,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,44,temperature_scaled,v1_matched_coverage,0.8002108592514496,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,44,temperature_scaled,v1_matched_error,0.14163372859025034,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,44,temperature_scaled,v1_blast_average_precision,0.6989992468915922,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,44,temperature_scaled,v2_matched_coverage,0.8002108592514496,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,44,temperature_scaled,v2_matched_error,0.12845849802371542,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
-larger_cnn_v2,audit,1897,44,temperature_scaled,v2_blast_average_precision,0.8823338574365063,,03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v1,development,2178,42,,selected_epoch,11,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,development,2178,42,,macro_f1,0.434,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,42,,accuracy,unavailable,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,42,,macro_f1,unavailable,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,development,2178,43,,selected_epoch,11,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,development,2178,43,,macro_f1,0.522,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,43,,accuracy,unavailable,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,43,,macro_f1,unavailable,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,development,2178,44,,selected_epoch,7,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,development,2178,44,,macro_f1,0.477,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,44,,accuracy,unavailable,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,44,,macro_f1,unavailable,,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,raw,accuracy,0.7528,0.0125,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,temperature_scaled,accuracy,0.7528,0.0125,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,raw,macro_f1,0.4623,0.0451,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,temperature_scaled,macro_f1,0.4623,0.0451,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,raw,nll,0.7922,0.0148,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,temperature_scaled,nll,0.7503,0.0578,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,raw,ece,0.0733,0.0433,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,temperature_scaled,ece,0.0579,0.0361,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,raw,coverage,0.8445,0.0239,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,temperature_scaled,coverage,0.8378,0.0204,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,raw,accepted_error,0.1716,0.0180,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,temperature_scaled,accepted_error,0.1699,0.0201,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,raw,accepted_missed_blast_fraction,0.6165,0.3516,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v1,audit,1897,mean,temperature_scaled,accepted_missed_blast_fraction,0.5890,0.4011,(OLD) 02-mz-larger-cnn-single-focus.ipynb cell 6 output 0
+larger_cnn_v2,development,2178,42,,selected_epoch,12,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,development,2178,42,,macro_f1,0.619,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,42,,accuracy,unavailable,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,42,,macro_f1,unavailable,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,development,2178,43,,selected_epoch,12,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,development,2178,43,,macro_f1,0.485,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,43,,accuracy,unavailable,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,43,,macro_f1,unavailable,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,development,2178,44,,selected_epoch,12,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,development,2178,44,,macro_f1,0.544,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,44,,accuracy,unavailable,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,44,,macro_f1,unavailable,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,raw,accuracy,0.7890,0.0274,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,temperature_scaled,accuracy,0.7890,0.0274,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,raw,macro_f1,0.5298,0.0479,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,temperature_scaled,macro_f1,0.5298,0.0479,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,raw,nll,0.7249,0.1339,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,temperature_scaled,nll,0.6364,0.1166,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,raw,ece,0.0834,0.0102,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,temperature_scaled,ece,0.0310,0.0114,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,raw,coverage,0.8252,0.0355,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,temperature_scaled,coverage,0.8238,0.0360,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,raw,accepted_error,0.1213,0.0309,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,temperature_scaled,accepted_error,0.1188,0.0290,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,raw,accepted_missed_blast_fraction,0.2155,0.1337,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,mean,temperature_scaled,accepted_missed_blast_fraction,0.1855,0.1139,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 8 output 0
+larger_cnn_v2,audit,1897,42,temperature_scaled,v1_matched_coverage,0.8002108592514496,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,42,temperature_scaled,v1_matched_error,0.1310935441370224,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,42,temperature_scaled,v1_blast_average_precision,0.7072353369299842,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,42,temperature_scaled,v2_matched_coverage,0.8002108592514496,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,42,temperature_scaled,v2_matched_error,0.07839262187088274,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,42,temperature_scaled,v2_blast_average_precision,0.8604413762728059,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,43,temperature_scaled,v1_matched_coverage,0.8002108592514496,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,43,temperature_scaled,v1_matched_error,0.18247694334650857,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,43,temperature_scaled,v1_blast_average_precision,0.5535087608747029,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,43,temperature_scaled,v2_matched_coverage,0.8002108592514496,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,43,temperature_scaled,v2_matched_error,0.116600790513834,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,43,temperature_scaled,v2_blast_average_precision,0.8381160245435942,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,44,temperature_scaled,v1_matched_coverage,0.8002108592514496,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,44,temperature_scaled,v1_matched_error,0.14163372859025034,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,44,temperature_scaled,v1_blast_average_precision,0.6989992468915922,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,44,temperature_scaled,v2_matched_coverage,0.8002108592514496,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,44,temperature_scaled,v2_matched_error,0.12845849802371542,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
+larger_cnn_v2,audit,1897,44,temperature_scaled,v2_blast_average_precision,0.8823338574365063,,(OLD) 03-mz-larger-cnn-multi-focus.ipynb cell 12 output 2
 rhs_dinov2_single_scratch,test,3657,42,,accuracy,0.6421,,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 12 output 1; Rejuyan Hossain Shawon; UTC run date 2026-11-22
 rhs_dinov2_single_scratch,test,3657,42,,macro_precision,0.4491,,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 12 output 1; Rejuyan Hossain Shawon; UTC run date 2026-11-22
 rhs_dinov2_single_scratch,test,3657,42,,macro_recall,0.5439,,(OLD) 07-rhs-dinov2-single-scratch.ipynb cell 12 output 1; Rejuyan Hossain Shawon; UTC run date 2026-11-22
