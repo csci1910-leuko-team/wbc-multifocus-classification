@@ -28,11 +28,15 @@ CNN settings (all four configurations): AdamW, learning rate 0.001, weight decay
 | 2026-11-23 | Mohammed Zaid | Larger CNN v2 | 96×96, 10 planes, 30 channels, 8 residual blocks; CNN settings | 43 | Development macro-F1 0.485 | Selected epoch 12;  |
 | 2026-11-23 | Mohammed Zaid | Larger CNN v2 | 96×96, 10 planes, 30 channels, 8 residual blocks; CNN settings | 44 | Development macro-F1 0.544 | Selected epoch 12;  |
 
+## Gradient boosting final test
+
+The [executed notebook](../notebooks/1-mz-gradient-boosting.ipynb) scored 50.63% ± 0.65 pp accuracy and 27.10% ± 1.60 pp macro-F1 across seeds 42, 43 and 44 on the 3,657 held-out Park test cells. See the [per-seed metrics](gradient_boosting_test_results/test_metrics.csv) and [archived validation notebook](<../notebooks/(OLD) 1-mz-gradient-boosting.ipynb>).
+
 ## Aggregate results (three seeds, mean ± SD)
 
 | Model | Evaluation subset | Accuracy | Macro-F1 | Notes |
 |---|---|---:|---:|---|
-| Gradient boosting | Full validation | 49.11% ± 0.63 pp | 0.2320 ± 0.0066 | Non-deep baseline; SHAP highlights color features |
+| Gradient boosting (archived) | Full validation | 49.11% ± 0.63 pp | 0.2320 ± 0.0066 | Non-deep baseline; SHAP highlights color features |
 | Small CNN v1 | Validation audit | 72.18% ± 0.95 pp | 0.3036 ± 0.0236 | Nucleus-sensitive predictions |
 | Small CNN v2 | Validation audit | 64.36% ± 7.52 pp | 0.3129 ± 0.0243 | Resolution ablation; no consistent overall improvement |
 | Larger CNN v1 | Validation audit | 75.28% ± 1.25 pp | 0.4623 ± 0.0451 | Increased representation capacity |
@@ -40,7 +44,7 @@ CNN settings (all four configurations): AdamW, learning rate 0.001, weight decay
 
 The GB and CNN evaluation subsets differ, so these numbers are not a strictly matched comparison. CNN confidence thresholds are selected on development data, not external dataset.
 
-Source cell and output indexes are zero-based. Mean rows summarize three seeds with sample SD. Individual CNN audit metrics missing from printed outputs are marked unavailable. The v1/v2 prefixes on matched-coverage metrics identify the reference and new model in the source notebook. Final test and external results for the five Mohammed Zaid experiments listed above are pending in this snapshot.
+Source cell and output indexes are zero-based. Mean rows summarize three seeds with sample SD. Individual CNN audit metrics missing from printed outputs are marked unavailable. The v1/v2 prefixes on matched-coverage metrics identify the reference and new model in the source notebook. The historical rows above record the original validation and audit runs. The final Gradient Boosting and Larger CNN test results are in the [final report](../reports/final_report.md).
 
 
 ## Rejuyan Hossain Shawon — DINOv2, ResNet-34 and focal-plane ablation

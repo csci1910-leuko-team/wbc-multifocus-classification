@@ -26,6 +26,10 @@ Upload both files to Google Drive.
 Open the notebooks in Google Colab and connect to Google Drive.
 Run all cells using Runtime → Run all and save the results.
 
+## Final report
+
+[Final project report](reports/final_report.md)
+
 ### Final notebook entry points
 
 Use the notebooks for the model or analysis you want to reproduce. The earlier baseline and CNN notebooks use Colab. The executed DINOv2 and ResNet originals include Kaggle inputs or notebook-specific setup cells. Follow the linked notebook's setup and use the saved split.
