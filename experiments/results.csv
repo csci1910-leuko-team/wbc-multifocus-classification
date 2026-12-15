@@ -909,3 +909,25 @@ rhs_dinov2_external_validation,external,16027,42,extended_8_class:threshold_0.9,
 rhs_dinov2_external_validation,external,16027,42,extended_8_class:threshold_0.9,selective_risk,0.2231,,7.1-rhs-dinov2-external-validation-6class-8class.ipynb cell 31 output 0; single checkpoint epoch 16; Rejuyan Hossain Shawon; UTC run date 2026-12-14
 rhs_dinov2_external_validation,external,16027,42,extended_8_class:threshold_0.9,accepted_errors,1563,,7.1-rhs-dinov2-external-validation-6class-8class.ipynb cell 31 output 0; single checkpoint epoch 16; Rejuyan Hossain Shawon; UTC run date 2026-12-14
 rhs_dinov2_external_validation,external,16027,42,extended_8_class:threshold_0.9,deferred_errors,5270,,7.1-rhs-dinov2-external-validation-6class-8class.ipynb cell 31 output 0; single checkpoint epoch 16; Rejuyan Hossain Shawon; UTC run date 2026-12-14
+larger_cnn_v1,test,3657,mean,temperature_scaled,accuracy,0.7111,0.0287,2-mz-larger-cnn-single-focus.ipynb cell 10 output 0
+larger_cnn_v1,test,3657,mean,temperature_scaled,macro_f1,0.4786,0.0577,2-mz-larger-cnn-single-focus.ipynb cell 10 output 0
+larger_cnn_v1,test,3657,mean,temperature_scaled,coverage,0.8481,0.007,2-mz-larger-cnn-single-focus.ipynb cell 10 output 0
+larger_cnn_v1,test,3657,mean,temperature_scaled,accepted_error,0.231,0.0192,2-mz-larger-cnn-single-focus.ipynb cell 10 output 0
+larger_cnn_v2,test,3657,mean,temperature_scaled,accuracy,0.7508,0.0204,2.1-mz-larger-cnn-multi-focus.ipynb cell 10 output 0
+larger_cnn_v2,test,3657,mean,temperature_scaled,macro_f1,0.5669,0.0397,2.1-mz-larger-cnn-multi-focus.ipynb cell 10 output 0
+larger_cnn_v2,test,3657,mean,temperature_scaled,coverage,0.8062,0.0547,2.1-mz-larger-cnn-multi-focus.ipynb cell 10 output 0
+larger_cnn_v2,test,3657,mean,temperature_scaled,accepted_error,0.1686,0.0342,2.1-mz-larger-cnn-multi-focus.ipynb cell 10 output 0
+r2plus1d18,test,3657,mean,temperature_scaled,accuracy,0.851244,0.005337,3-sr-mz-r2plus1d18-multi-focus.ipynb cell 10 output 0
+r2plus1d18,test,3657,mean,temperature_scaled,macro_f1,0.734051,0.008241,3-sr-mz-r2plus1d18-multi-focus.ipynb cell 10 output 0
+r2plus1d18,test,3657,mean,temperature_scaled,coverage,0.74706,0.005611,3-sr-mz-r2plus1d18-multi-focus.ipynb cell 10 output 0
+r2plus1d18,test,3657,mean,temperature_scaled,accepted_error,0.060753,0.007079,3-sr-mz-r2plus1d18-multi-focus.ipynb cell 10 output 0
+syed_dinov2_bodzas,park_test_shared,2545,42,temperature_scaled,accuracy,0.871513,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,park_test_shared,2545,42,temperature_scaled,macro_f1,0.820601,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,park_test_shared,2545,42,temperature_scaled,coverage,0.80275,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,park_test_shared,2545,42,temperature_scaled,accepted_accuracy,0.954479,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,park_test_shared,2545,42,temperature_scaled,accepted_blast_misses,52,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,bodzas_shared,16027,42,temperature_scaled,accuracy,0.611281,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,bodzas_shared,16027,42,temperature_scaled,macro_f1,0.603688,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,bodzas_shared,16027,42,temperature_scaled,coverage,0.342984,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,bodzas_shared,16027,42,temperature_scaled,accepted_accuracy,0.839185,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table
+syed_dinov2_bodzas,bodzas_shared,16027,42,temperature_scaled,accepted_blast_misses,427,,7-sr-dinov2-bodzas-external.ipynb cell 32 output table

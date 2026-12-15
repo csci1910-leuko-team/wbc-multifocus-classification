@@ -6,29 +6,44 @@
 
 White blood cell classification using multi-focus microscopy images with selective prediction
 
-## Team Information
+## Question and team
 
-**Team Callsign:** leuko
+How much do ten focal views improve white blood cell classification and reduce errors at a fixed review workload? The intended stakeholder is a laboratory technologist prioritizing images for review. We compare one-focus and multi-focus models on held-out Park slides and evaluate a frozen single-focus model on the external Bodzas dataset. [Final report](reports/final_report.md)
 
-**Project Title:** Selective White Blood Cell Classification Using Multi-Focus Microscopy Images
+| Member | Work streams |
+|---|---|
+| Mohammed Zaid (@MometasoneFuroate) | Shared split and reproducibility, gradient boosting, Larger CNNs, final R(2+1)D-18, and interpretability |
+| Rejuyan Hossain Shawon (@Rejuyan-Hossain-Shawon) | DINOv2 scratch and pretrained comparisons, ResNet-34, multi-seed analysis, focal-plane ablation, and additional external evaluation |
+| Syed Rahman (@Syed-ccny-cuny) | Preliminary 3D CNN, Bodzas external testing, and responsible AI |
 
-**Team Members:**
-1. Rejuyan Hossain Shawon
-2. Syed Rahman 
-3. Mohammed Zaid 
+## Setup and reproduce the main results
 
-**Requirements**
-Reproducing Results
+From a clean checkout, run the standard-library audit below. It reconstructs every row of Table 3 from saved per-seed CSVs and executed notebook summaries, then checks the values against the report.
 
-Download multi-focus-wbc-dataset.zip using the link provided in data/README.md.
-Download data/data_split.csv.
-Upload both files to Google Drive.
-Open the notebooks in Google Colab and connect to Google Drive.
-Run all cells using Runtime → Run all and save the results.
+~~~sh
+python -m leuko.report_metrics --check
+~~~
 
-## Final report
+For full runs, use Python 3.12 or 3.13 and install the pinned local dependencies. For hosted runs, use the Colab or Kaggle environment referenced by each notebook. Download the original Park ZIP and copy the committed split using the dataset instructions. Colab notebooks expect both in Google Drive. The Kaggle notebooks build a manifest from their dataset inputs. [Dataset setup](data/README.md) · [Reproduction details and checkpoint access](docs/reproducibility.md)
 
-[Final project report](reports/final_report.md)
+~~~sh
+python -m pip install -r requirements.txt
+python -m leuko.pipeline --model gradient_boosting --check
+python -m pytest -q
+~~~
+
+Open the notebooks in the order below. Configure the dataset and result paths in their setup cells, then use Run all. The gradient boosting notebook runs on CPU. Use a GPU runtime for neural models.
+
+| Table 3 row | Notebook run order | Saved result |
+|---|---|---|
+| Gradient boosting | 1 | Test metrics CSV in the download ZIP |
+| Larger CNN v1 | 2 | Test metrics and summary CSVs in the v1 Drive run |
+| Larger CNN v2 | 2, then 2.1 | Test metrics and summary CSVs in the v2 Drive run, with the completed v1 folder for the paired comparison |
+| R(2+1)D-18 | 3 | Test summary after all three validation-selected policies have been saved |
+| DINOv2 ten focus | 4.1, 4.2, 4.3, then 4.4 | Test and calibrated selective summaries from 4.4 |
+| ResNet-34 ten focus | 5.1 and 5.2, then 5.3 | Test and calibrated selective summaries from 5.3 |
+
+Mohammed Zaid reported rerunning notebooks after a fresh clone and observing matching results. The date, notebook numbers and compared outputs were not recorded. The saved-output audit reproduces the table from Git-tracked evidence. A fresh training run also needs the original dataset and hosted-runtime paths.
 
 ### Final notebook entry points
 
@@ -57,6 +72,8 @@ The [DINOv2 continuation notebook](notebooks/4.5-rhs-dinov2-multi-pretrained-v2-
 The final Larger CNN notebooks evaluate 3,657 Park test cells. Run the single-focus notebook first for the paired comparison. The earlier internal-audit runs are archived under (OLD). Each v2 comparison uses its matching v1 run directory. Package commands and environment notes are in [reproducibility](docs/reproducibility.md). See [methodology](docs/methodology.md), [recorded metrics](experiments/results.csv), [figures](reports/figures/index.csv), [responsible AI](docs/responsible-ai.md), the [interpretability plan](docs/interpretability_plan.md) and the [AI usage log](docs/ai-usage.md).
 
 ## Project Organization
+
+The Cookiecutter layout uses the importable leuko package for shared code in place of src. The experiments directory stores run configurations and metrics. [Report and figures](reports/README.md)
 
 ```
 ├── Makefile           <- Makefile with convenience commands like `make data` or `make train`

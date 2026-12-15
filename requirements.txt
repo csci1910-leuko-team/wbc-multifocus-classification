@@ -12,15 +12,15 @@ pytest==9.2.0
 ruff==0.17.6
 -e .
 
-# RHS notebook dependencies (historical versions not verified).
+# Pinned local notebook dependencies. Historical hosted environments may differ.
 # Select torchvision compatible with the installed torch/CUDA runtime.
 # Colab-specific services are provided by Colab, not installed here.
-transformers
-torchvision
-pandas
-scipy
-tqdm
-requests
-remotezip
-kagglehub
-ipython
+transformers==4.57.6
+torchvision==0.29.2
+pandas==3.0.3
+scipy==1.17.1
+tqdm==4.67.1
+requests==2.32.5
+remotezip==0.12.3
+kagglehub==0.3.13
+ipython==9.10.0

@@ -1,5 +1,19 @@
 # Reproduction from a checkout
 
+## Final report and saved evidence
+
+Run the standard-library audit from the repository root.
+
+~~~sh
+python -m leuko.report_metrics --check
+~~~
+
+It rebuilds all six rows of Table 3 from saved per-seed CSVs and notebook output. For full training, use the [ordered notebook instructions](../README.md#setup-and-reproduce-the-main-results).
+
+Start the ten-focus Larger CNN after the single-focus run, with both writing to the same Drive results root. For DINOv2 and ResNet-34, run the seed-specific notebooks before the aggregation notebooks and set the analysis input paths to the three saved run directories. Focal ablation and external inference require the matching checkpoints in the [model inventory](../models/README.md). Notebook 7.1 records an interrupted dataset download followed by completed evaluation outputs. Configure the dataset access and checkpoint paths before attempting a fresh run.
+
+## Historical package pipeline
+
 Install from the repository root with python -m pip install -r requirements.txt. Use an editable checkout so the package can locate experiments/configs and data/data_split.csv. On Colab, mount Drive, change into the checkout, select a GPU for CNNs and pass the mounted file paths. The archived notebooks also retain their Colab entry points. Copy the Park ZIP to fast local storage. Allow roughly 10 GB of disk for the multi-focus cache and ZIP, plus output space.
 
 Boosting dependency pins match its archived install cell. CNN PyTorch and OpenCV pins are local component-test versions. Exact historical GPU environments require the Drive run settings and any original environment export the team retained. The package creates a unique output directory under runs/MODEL/ and writes COMPLETE after all stages succeed. Use --output-root on mounted Drive for persistent runs. The optional --check verifies configuration and the split without training.
