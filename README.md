@@ -8,7 +8,7 @@ White blood cell classification using multi-focus microscopy images with selecti
 
 ## Question and team
 
-How much do ten focal views improve white blood cell classification and reduce errors at a fixed review workload? The intended stakeholder is a laboratory technologist prioritizing images for review. We compare one-focus and multi-focus models on held-out Park slides and evaluate a frozen single-focus model on the external Bodzas dataset. [Final report](reports/final_report.md)
+How much do ten focal views improve white blood cell classification and reduce errors at a fixed review workload? The intended stakeholder is a laboratory technologist prioritizing images for review. We compare one-focus and multi-focus models on held-out Park slides and evaluate a frozen single-focus model on the external Bodzas dataset. [Final report](reports/final_report.md) · [Final presentation](reports/presentation.pdf)
 
 | Member | Work streams |
 |---|---|
